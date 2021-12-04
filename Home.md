@@ -2,15 +2,15 @@ Welcome to the piano-pour-adulte-debutant wiki!
 
 # Trouver la bonne partition
 
-tout à commencé en voulant jouer un livre de chansons 
+Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/chansons.png)
 
-je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, ma première note de la partition
+je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, la première note de cette partition
 
 [j'ai du bon tabac](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20original.3gpp)
 
-si je commence à jouer avec une autre note, j'ai le même air de musique, et je n'ai plus que des touches blanches
+si je commence à jouer avec une autre note comme le sol, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano
 
 [j'ai du bon tabac en commançant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20en%20commen%C3%A7ant%20par%20un%20sol.3gpp)
 
