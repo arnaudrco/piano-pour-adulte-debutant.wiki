@@ -12,7 +12,7 @@ je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il fa
 
 si je commence à jouer avec une autre note comme le sol, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano
 
-[j'ai du bon tabac en commançant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20en%20commen%C3%A7ant%20par%20un%20sol.3gpp)
+[j'ai du bon tabac en commençant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20en%20commen%C3%A7ant%20par%20un%20sol.3gpp)
 
 # Jouer en comptant ses doigts
 
