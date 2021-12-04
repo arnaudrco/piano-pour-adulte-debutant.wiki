@@ -16,7 +16,7 @@ si je commence à jouer avec une autre note comme le sol, j'ai le même air de m
 
 # Jouer en comptant ses doigts
 
-je joue en comptant sur mes doigts : le pouce est le "1", puis l'index le "2" jusqu'au "5"
+je joue en comptant sur mes doigts : le pouce est le "1", puis l'index le "2" et ainsi jusqu'au petit doigt le "5"
 
 ![je compte sur mes doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/compter%20sur%20ses%20doigts.png)
 
