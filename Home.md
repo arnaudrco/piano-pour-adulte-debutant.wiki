@@ -31,3 +31,4 @@ si je place mes 2 pouces sur une autre note comme le "DO" : je n'ai plus à joue
 
 ![plus de dieze](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dieze.png)
 
+https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
