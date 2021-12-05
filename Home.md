@@ -14,6 +14,8 @@ si je commence à jouer avec une autre note comme le sol, en déplaçant mes mai
 
 [j'ai du bon tabac en commençant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20en%20commen%C3%A7ant%20par%20un%20sol.3gpp)
 
+la note de départ d'une partition peut être choisie comme vous voulez ; cela change simplement la tonalité ; vous pouvez en choisir une qui vous évitera souvent de jouer les touches noires du clavier : les dièses ou les bémols
+
 # Jouer en comptant ses doigts
 
 je joue en comptant sur mes doigts : le pouce est le "1", puis l'index le "2" et ainsi jusqu'au petit doigt le "5"
