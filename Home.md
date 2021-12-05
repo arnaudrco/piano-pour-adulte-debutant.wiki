@@ -6,15 +6,15 @@ Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/chansons.png)
 
-je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, la première note de cette partition ( ré, mi, fa dièse, etc )
+je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, les premières note de cette partition sont ré, mi, fa dièse ( touche noire à droite du fa )
 
 [j'ai du bon tabac](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20original.3gpp)
 
-si je commence à jouer avec une autre note comme le sol, en déplaçant mes mains, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano ( sol, fa, mi, etc )
+si je commence à jouer avec une autre note comme le sol, en déplaçant mes mains, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano avec sol, fa et mi.
 
 [j'ai du bon tabac en commençant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20en%20commen%C3%A7ant%20par%20un%20sol.3gpp)
 
-la note de départ d'une partition peut être choisie comme vous voulez ; cela change simplement la tonalité ; vous pouvez en choisir une qui vous évitera souvent de jouer les touches noires du clavier : les dièses ou les bémols
+la note de départ d'une partition peut être choisie comme vous voulez ; cela change simplement la tonalité ; vous pouvez en choisir une qui vous évitera le plus souvent de jouer les touches noires du clavier : les dièses ou les bémols
 
 # Jouer en comptant ses doigts
 
