@@ -20,15 +20,15 @@ la note de départ d'une partition peut être choisie comme vous voulez ; cela c
 
 # Jouer en comptant ses doigts
 
-je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour représenter la note do, puis l'index le "2" pour la note ré et ainsi jusqu'au petit doigt le "5" pour la note sol
+je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour représenter la note sol, puis l'index le "2" pour la note la et ainsi jusqu'au petit doigt le "5" pour la note ré
 
 ![je compte sur mes doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/compter%20sur%20ses%20doigts.png)
 
-# Positionner mon pouce sur la bonne note
-
 ![je place mes pouces](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/positionner%20ses%20pouces.png)
 
-Si je place mon pouce droit sur la note marquée "DO": je n'ai plus à jouer les touches noires sur une partition et ma partition est alors 
+# Positionner mon pouce sur la bonne note
+
+Si je place mon pouce droit sur la note marquée "SOL": je n'ai plus à jouer les touches noires sur une partition et ma partition est alors 
 
 123 12
 234 43
