@@ -1,5 +1,7 @@
 Welcome to the piano-pour-adulte-debutant wiki!
 
+[repair café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
+
 # Trouver la bonne partition
 
 Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
