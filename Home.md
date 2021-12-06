@@ -24,16 +24,16 @@ je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour 
 
 ![je compte sur mes doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/compter%20sur%20ses%20doigts.png)
 
-# Positionner ses pouces
+# Positionner mon pouce sur la bonne note
 
 ![je place mes pouces](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/positionner%20ses%20pouces.png)
 
-Si je place mes 2 pouces sur la note marquée "SOL" en bleu : je n'ai plus à jouer les touches noires sur une partition avec un dièse
+Si je place mon pouce droit sur la note marquée "DO": je n'ai plus à jouer les touches noires sur une partition et ma partition est alors 
 
-
-
-
-
+123 12
+234 43
+123 12
+2345 1
 
 ![plus de dieze](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dieze.png)
 
