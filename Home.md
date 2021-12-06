@@ -28,7 +28,7 @@ mes 2 pouces peuvent se placer sur la note "DO"
 
 ![je place mes pouces](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/positionner%20ses%20pouces.png)
 
-si je place mes 2 pouces sur une autre note comme le "SOL" : je n'ai plus à jouer les touches noires sur ma partition 
+si je déplace mes 2 pouces sur le "SOL" : je n'ai plus à jouer les touches noires sur une partition avec un dièse
 
 
 ![plus de dieze](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dieze.png)
