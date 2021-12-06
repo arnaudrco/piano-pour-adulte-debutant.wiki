@@ -20,17 +20,19 @@ la note de départ d'une partition peut être choisie comme vous voulez ; cela c
 
 # Jouer en comptant ses doigts
 
-je joue en comptant sur mes doigts : le pouce est le "1", puis l'index le "2" et ainsi jusqu'au petit doigt le "5"
+je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour représenter la note do, puis l'index le "2" pour la note ré et ainsi jusqu'au petit doigt le "5" pour la note sol
 
 ![je compte sur mes doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/compter%20sur%20ses%20doigts.png)
 
 # Positionner ses pouces
 
-mes 2 pouces peuvent se placer sur la note "DO" 
-
 ![je place mes pouces](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/positionner%20ses%20pouces.png)
 
-si je déplace mes 2 pouces sur le "SOL" : je n'ai plus à jouer les touches noires sur une partition avec un dièse
+Si je place mes 2 pouces sur la note marquée "SOL" en bleu : je n'ai plus à jouer les touches noires sur une partition avec un dièse
+
+
+
+
 
 
 ![plus de dieze](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dieze.png)
