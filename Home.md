@@ -35,11 +35,14 @@ Si je place mon pouce droit sur la note marquée "SOL": je n'ai plus à jouer le
 123 12
 2345 1
 
+je commence à jouer par un ré
+
 ![première note ré](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
+
+ou par un do
 
 ![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
 
-![plus de dieze](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dieze.png)
 
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
