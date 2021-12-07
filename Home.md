@@ -39,7 +39,7 @@ je commence à jouer par un do : la partition la plus simple
 
 ![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
 
-ou par un fa en prenant un si bémol
+ou par un fa en jouant le si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
 
