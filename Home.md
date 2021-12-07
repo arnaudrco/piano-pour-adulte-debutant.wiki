@@ -35,12 +35,16 @@ Si je place mon pouce droit sur la note marquée "SOL": je n'ai plus à jouer le
 123 12
 2345 1
 
-je commence à jouer par un do
+je commence à jouer par un do : la partition la plus simple
 
 ![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
 
-ou par un fa
+ou par un fa en prenant un si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
+
+ou par un ré avec un fa dièse et un do dièse
+
+![fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/tabac.png)
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
