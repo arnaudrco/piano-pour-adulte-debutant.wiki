@@ -56,4 +56,6 @@ ou par un ré avec un fa dièse et un do dièse
 
 ![fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/tabac.png)
 
+Certains claviers ont un réglage de la tonalité pour m'ajuster avec les autres instruments et je garde ma partition la plus facile !
+
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
