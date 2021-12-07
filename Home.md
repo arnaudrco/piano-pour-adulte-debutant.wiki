@@ -28,18 +28,25 @@ je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour 
 
 # Positionner mon pouce sur la bonne note
 
-Si je place mon pouce droit sur la note marquée "SOL": je n'ai plus à jouer les touches noires sur une partition et ma partition est alors 
+Je place mon pouce droit sur la note marquée "SOL et ma partition est alors 
 
 123 12
 234 43
 123 12
 2345 1
 
-je commence à jouer par un do : la partition la plus simple
+Ou je place mon pouce gauche sur la note marquée "SOL": 
+
+543 54 
+432 23 
+543 54 
+4321 5
+
+Je n'ai plus à jouer les touches noires sur une partition : la partition la plus simple
 
 ![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
 
-ou par un fa en jouant le si bémol
+je commence par un fa en jouant le si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
 
