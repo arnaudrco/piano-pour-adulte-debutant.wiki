@@ -56,8 +56,10 @@ ou par un ré avec un fa dièse et un do dièse
 
 ![fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/tabac.png)
 
+Pour une partition avec un dièse, nous montons de 3 touches, avec un bémol descendons de 3 touches, avec trois bémols, nous commençons par un mi au lieu d'un sol
+
 ![avec un mi au lieu d'un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/valse.png)
 
-Certains claviers ont un réglage de la tonalité par pas (un demi-ton) pour m'ajuster avec les autres instruments et je garde ma partition la plus facile !
+Certains claviers ont un réglage de la tonalité par pas (un demi-ton) pour m'ajuster avec les autres instruments et je garde ma partition la plus facile.
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
