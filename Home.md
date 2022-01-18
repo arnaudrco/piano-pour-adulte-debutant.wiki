@@ -56,7 +56,11 @@ ou par un ré avec un fa dièse et un do dièse
 
 ![fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/tabac.png)
 
-Pour une partition avec un dièse, nous montons de 3 touches, avec un bémol descendons de 3 touches, avec trois bémols, nous commençons par un mi au lieu d'un sol
+# Comment choisir la note la plus facile ?
+
+En sautant de quelques touches : Pour une partition avec un dièse, nous sautons en montant de 3 touches, avec un bémol en descendant de 3 touches, avec trois dièses, nous sautons en montant de 2 touches, avec un trois bémols en descendant de 2 touches
+
+Pour la valse de Chostakovitch par exemple, nous commençons par un mi au lieu d'un sol ; il se trouve juste la ligne en dessous
 
 ![avec un mi au lieu d'un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/valse.png)
 
