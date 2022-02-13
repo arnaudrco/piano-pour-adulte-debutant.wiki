@@ -54,7 +54,6 @@ c'est possible : je commence par un fa en jouant le si bémol
 
 ou par un ré avec un fa dièse et un do dièse
 
-![fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/tabac.png)
 
 # Comment choisir la note la plus facile ?
 
