@@ -2,6 +2,8 @@ Welcome to the piano-pour-adulte-debutant wiki!
 
 [repair café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
+anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
+
 # Trouver la bonne partition
 
 Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
@@ -25,7 +27,7 @@ je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour 
 ![je compte sur mes doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/compter%20sur%20ses%20doigts.png)
 
 ![je place mes pouces](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/positionner%20ses%20pouces.png)
-
+Welcome to the jouets wiki!
 # Positionner mon pouce sur la bonne note
 
 Je place mon pouce droit sur la note marquée "SOL et ma partition est alors 
