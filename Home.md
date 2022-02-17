@@ -65,4 +65,8 @@ Pour la valse de Chostakovitch par exemple, nous commençons par un mi au lieu d
 
 Certains claviers ont un réglage de la tonalité par pas (un demi-ton) pour m'ajuster avec les autres instruments et je garde ma partition la plus facile.
 
+Avec 2 bemols
+
+![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
+
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf
