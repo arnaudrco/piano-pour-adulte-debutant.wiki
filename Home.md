@@ -71,7 +71,7 @@ Les transpositions de gamme sont difficiles. Nous pouvons par contre les représ
 
 Avec 1 bemol, les 2 touches avec seulement un écart d'un demi-ton sont différentes. Nous avons souligné en jaune les bemols
 
-![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
+![bemol](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
 
 Avec 2 bemols, les 2 touches avec seulement un écart d'un demi-ton sont différentes. Nous avons souligné en jaune les bemols
 
