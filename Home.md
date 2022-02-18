@@ -69,12 +69,16 @@ Les transpositions de gamme sont difficiles. Nous pouvons par contre les représ
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
 
-Avec 1 bemol, les 2 touches avec seulement un écart d'un demi-ton sont différentes. 
+Avec 1 bemol en notant les touches avec un écart d'un demi-ton . 
 
 ![bemol](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
 
-Avec 2 bemols, les 2 touches avec seulement un écart d'un demi-ton sont différentes.
+Avec 2 bemols
 
-![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebb.png)
+![avec 3 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebb.png)
+
+Avec 3 bemols
+
+![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebbb.png)
 
 [présentation des armures ci jointe](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf)
