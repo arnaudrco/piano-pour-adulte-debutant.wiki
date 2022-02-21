@@ -90,6 +90,4 @@ Avec 3 bemols (bbb)
 
 C'est amusant : nous pouvons faire coincider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf)
 
-# Armures
-
 [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
