@@ -15,7 +15,7 @@ Comment trouver la partition la plus simple ? Tout a commencé en voulant jouer 
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/chansons.png)
 
-je veux jouer la partition pour un air simple : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, les premières note de cette partition sont ré, mi, fa dièse ( touche noire à droite du fa )
+je veux jouer la partition pour un air connu : "j'ai du bon tabac" , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, les premières note de cette partition sont ré, mi, fa dièse ( touche noire à droite du fa )
 
 [j'ai du bon tabac](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jai%20du%20bon%20tabac%20original.3gpp)
 
