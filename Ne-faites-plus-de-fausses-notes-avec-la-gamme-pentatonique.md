@@ -3,3 +3,5 @@ La gamme pentatonique s'obtient en supprimant des notes
 Pour la gamme do majeur, nous supprimons les notes Fa et Si : il n'y a plus d'écart d'un demi ton entre chaque note 
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/pentantonique.png)
+
+C'est très pratique pour jouer du Jazz au piano
