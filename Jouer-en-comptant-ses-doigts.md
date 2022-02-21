@@ -20,6 +20,3 @@ Ou je place mon pouce gauche sur la note marquée "SOL":
 543 54 
 4321 5
 
-Je n'ai plus à jouer les touches noires sur une partition : la partition la plus simple pour commencer
-
-![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
