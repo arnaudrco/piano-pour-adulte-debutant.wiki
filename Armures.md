@@ -2,15 +2,15 @@ Une difficulté au piano est de jouer avec des « armures » : nous présento
 
 Gamme Sol majeur ( Fa dièse ) : 
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png)
 
 Gamme Fa majeur ( Si bémol ) : 
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png)
 
 Gamme La majeur  (  Fa dièse  Do dièse  Sol dièse ) :  
 
-![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png
+![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png)
 
 
 
@@ -25,4 +25,4 @@ Nous avons représenté 3 réglettes : celle de notre gamme en Do majeur sans a
 
 En délaçant nos réglettes, nous pouvons faire coïncider les notes blanches jouées au piano !
 
-![reglette]https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png
+![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png)
