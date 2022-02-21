@@ -1,2 +1,3 @@
+La gamme pentatonique s'obtient en supprimant des notes 
 
-https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/pentantonique.pn
+![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/pentantonique.png)
