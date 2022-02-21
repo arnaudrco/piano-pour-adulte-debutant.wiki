@@ -2,8 +2,8 @@ Welcome to the piano-pour-adulte-debutant wiki!
 
 Sommaire:
 
-1. [partition](#partition)
-1. [armures](#armures)
+1. [Trouver la bonne partition](#partition)
+1. [Faire tomber les armures](#armures)
 
 ***
 
