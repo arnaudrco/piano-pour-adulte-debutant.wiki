@@ -1,23 +1,22 @@
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes 
 
-Gamme Sol majeur ( Fa dièse ) : 
+Avec cette armure, nous remplaçons la note Fa par Fa dièse, nous remplaçons la note Fa par Fa dièse
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png)
 
-Gamme Fa majeur ( Si bémol ) : 
+nous remplaçons la note Si par Si bémol
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png)
 
-Gamme La majeur  (  Fa dièse  Do dièse  Sol dièse ) :  
+nous remplaçons Fa Do et Sol par Fa dièse  Do dièse  Sol dièse ) :  
 
 ![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png)
 
-
-
 Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique sous Deezer avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
-Quelques explications
-L’oreille est sensible à l’écart entre les notes. Nous avons représenté les notes sur une réglette. 
 
+# Quelques explications
+
+L’oreille est sensible à l’écart entre les notes. Nous avons représenté les notes sur une réglette. 
 
 Ce qui est étonnant, c’est qu’une même mélodie peut être jouée avec une tonalité différente : nous pouvons faire glisser notre réglette horizontalement et retrouver la même mélodie !
 
