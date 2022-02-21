@@ -38,11 +38,11 @@ pour la main gauche : le doigt 5 est  un Sol
 
 # Comment jouer facilement une partition avec 3  « # » ?
 
-Placer les 2 pouces sur le si
+Placer les 2 pouces sur le Si
 
-pour la main droite : le doigt 5 est alors un fa
+pour la main droite : le doigt 5 est alors un Fa
 
-pour la main gauche : le doigt 5 est un mi
+pour la main gauche : le doigt 5 est un Mi
 
 # Quelques explications
 
