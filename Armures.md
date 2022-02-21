@@ -18,6 +18,30 @@ Pour les armures "b", nous remplaçons Si, Mi, La, Ré par les touches noires Si
 
 Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique sous Deezer avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
 
+# Comment jouer facilement une partition sans dièse?
+
+Nous allons maintenant faire ce qui est appelé une transposition en terme musical. Au lieu de placer les 2 pouces sur le Sol, nous allons placer les 2 pouces sur le Do, tout en continuant à déchiffrer la partition sans regarder le clavier. Cela revient à effectuer un décalage, la tonalité change, mais la mélodie est bien la même, et nous n’avons plus à nous soucier de l’armure
+
+pour la main droite : doigt 5 est  un Sol
+
+pour la main gauche : doigt 5 est  un Fa
+
+# Comment jouer facilement une partition sans bémol ?
+
+La transposition consiste à placer les 2 pouces sur le Ré
+
+pour la main droite : le doigt 5 est  un La
+
+pour la main gauche : le doigt 5 est  un Sol
+
+# Comment jouer facilement une partition avec 3  « # »?
+
+Placer les 2 pouces sur le si
+
+pour la main droite : le doigt 5 est alors un fa
+
+pour la main gauche : le doigt 5 est un mi
+
 # Quelques explications
 
 L’oreille est sensible à l’écart entre les notes. Nous avons représenté les notes sur une réglette. 
