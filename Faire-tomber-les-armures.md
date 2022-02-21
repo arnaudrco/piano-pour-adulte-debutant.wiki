@@ -2,13 +2,13 @@ Une difficulté au piano est de jouer avec des « armures » : nous présento
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures.png) 
 
-avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite
+avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite :
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png) 
 
 nous remplaçons la note Si par Si bémol, la touche noire juste à sa gauche
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png) 
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png) :
 
 nous remplaçons Fa Do et Sol par Fa dièse  Do dièse  Sol dièse :  
 
