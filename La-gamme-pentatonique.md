@@ -6,4 +6,4 @@ Pour la gamme do majeur, nous supprimons les notes Fa et Si : il n'y a plus d'é
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/pentantonique.png)
 
-C'est très pratique pour jouer du Jazz au piano
+C'est très pratique pour jouer du Jazz au piano : vous pouvez jouer toutes ces notes dans n'importe quel ordre en ajoutant une note de blues rapide pour rompre l'harmonie
