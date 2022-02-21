@@ -1,16 +1,10 @@
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes 
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures.png)
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures.png) : avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite
 
-Avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png) nous remplaçons la note Si par Si bémol, la touche noire juste à sa gauche
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png)
-
-nous remplaçons la note Si par Si bémol, la touche noire juste à sa gauche
-
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png)
-
-nous remplaçons Fa Do et Sol par Fa dièse  Do dièse  Sol dièse :  
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png) nous remplaçons Fa Do et Sol par Fa dièse  Do dièse  Sol dièse :  
 
 ![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png)
 
