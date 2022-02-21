@@ -4,7 +4,9 @@ Une difficulté au piano est de jouer avec des « armures » : nous présento
 
 avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite
 
-![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png) nous remplaçons la note Si par Si bémol, la touche noire juste à sa gauche
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png) 
+
+nous remplaçons la note Si par Si bémol, la touche noire juste à sa gauche
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png) 
 
