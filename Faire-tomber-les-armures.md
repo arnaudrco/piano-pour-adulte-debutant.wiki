@@ -52,6 +52,6 @@ Ce qui est étonnant, c’est qu’une même mélodie peut être jouée avec une
 
 Nous avons représenté 3 réglettes : celle de notre gamme en Do majeur sans armure donc ; puis la gamme en Sol majeur ou nous jouons à la place du Fa la note Fa# ; enfin la gamme Fa majeur ou nous jouons à la place du Si la note Si bémol
 
-En délaçant nos réglettes, nous pouvons faire coïncider les notes blanches jouées au piano !
+En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches jouées au piano !
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png)
