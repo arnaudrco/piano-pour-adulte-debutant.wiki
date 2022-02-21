@@ -92,4 +92,4 @@ C'est amusant : nous pouvons faire coincider la note ré (bbb), la (bb) et mi (b
 
 # armures
 
-[armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Armures)
+[Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Armures)
