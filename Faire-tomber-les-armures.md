@@ -1,5 +1,7 @@
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes 
 
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures.png)
+
 Avec cette armure, nous remplaçons la note Fa par Fa dièse, la touche noire juste à sa droite
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png)
