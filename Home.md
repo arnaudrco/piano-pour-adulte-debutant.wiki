@@ -81,7 +81,7 @@ Avec 3 bemols
 
 ![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebbb.png)
 
-C'est amusant : nous pouvons faire coincider le la (bbb) le xxx (bb) et le xxx (b) avec le si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire
+C'est amusant : nous pouvons faire coincider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire
 
-nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf)
+Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf)
 
