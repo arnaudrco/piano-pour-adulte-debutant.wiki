@@ -26,18 +26,15 @@ si je commence à jouer avec une autre note comme le sol, en déplaçant mes mai
 
 la note de départ d'une partition peut être choisie comme vous voulez ; cela change simplement la tonalité ; vous pouvez en choisir une qui vous évitera le plus souvent de jouer les touches noires du clavier : les dièses ou les bémols
 
-voici une partition plus simple pour commencer
+voici une partition plus simple pour commencer en commençant par un do
 
 ![ou un do](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac%20commen%C3%A7ant%20par%20do.png)
 
 # Et si je veux changer ?
 
-c'est possible : je commence par un fa en jouant le si bémol
+c'est possible : je peux commencer par un fa en jouant le si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
-
-ou par un ré avec un fa dièse et un do dièse
-
 
 # Comment choisir la note la plus facile ?
 
