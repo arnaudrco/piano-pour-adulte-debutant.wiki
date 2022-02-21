@@ -2,15 +2,15 @@ Une difficulté au piano est de jouer avec des « armures » : nous présento
 
 Gamme Sol majeur ( Fa dièse ) : 
 
-![armured]https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png
 
 Gamme Fa majeur ( Si bémol ) : 
 
-![armured]https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png
+![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureb.png
 
 Gamme La majeur  (  Fa dièse  Do dièse  Sol dièse ) :  
 
-![armureddd]https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png
+![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png
 
 
 
