@@ -2,14 +2,14 @@ Welcome to the piano-pour-adulte-debutant wiki!
 
 Sommaire:
 
-1. [Trouver la bonne partition](#partition)
-1. [Faire tomber les armures](#armures)
+1. [Trouver la bonne partition](#Partition)
+1. [Faire tomber les armures](#Armures)
 
 ***
 
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) ateliers numériques [repair-café-d'orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
-#partition 
+# Partition 
 
 Trouver la bonne partition. Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
 
@@ -90,6 +90,6 @@ Avec 3 bemols (bbb)
 
 C'est amusant : nous pouvons faire coincider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf)
 
-# armures
+# Armures
 
 [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Armures)
