@@ -3,7 +3,7 @@ Welcome to the piano-pour-adulte-debutant wiki!
 Sommaire:
 
 1. [Trouver la bonne partition](#Partition)
-1. [Faire tomber les armures](#Armures)
+1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
 
 ***
 
