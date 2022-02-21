@@ -14,7 +14,7 @@ nous remplaçons Fa Do et Sol par Fa dièse  Do dièse  Sol dièse :
 
 ![armureddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armureddd.png)
 
-Dans l'ordre, nous remplaçons Fa, Do, Sol, Ré par les touches noires Fa diese Do dièse  Sol dièse et Ré dièse 
+Dans l'ordre, nous remplaçons Fa, Do, Sol, Ré par les touches noires Fa dièse Do dièse  Sol dièse et Ré dièse 
 
 Pour les armures "b", nous remplaçons Si, Mi, La, Ré par les touches noires Si bémol, Mi bémol, La bémol, Ré bémol
 
