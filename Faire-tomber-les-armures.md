@@ -55,3 +55,5 @@ Nous avons représenté 3 réglettes : celle de notre gamme en Do majeur sans a
 En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches jouées au piano !
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png)
+
+Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
