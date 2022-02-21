@@ -46,7 +46,7 @@ Pour la valse de Chostakovitch par exemple, nous commençons par un mi au lieu d
 
 Certains claviers ont un réglage de la tonalité par pas (un demi-ton) pour m'ajuster avec les autres instruments et je garde ma partition la plus facile.
 
-Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme en do majeur.
+Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano, le do majeur.
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
 
