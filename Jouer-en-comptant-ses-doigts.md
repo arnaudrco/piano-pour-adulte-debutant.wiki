@@ -6,7 +6,7 @@ je joue en comptant sur mes doigts : le pouce de la main droite est le "1" pour 
  
 # Positionner mon pouce sur la bonne note
 
-Je place mon pouce droit sur la note marquée "SOL et ma partition est alors 
+Je place mon pouce droit sur la note marquée "SOL et la partition "j'ai du bon tabac" est alors 
 
 123 12
 234 43
