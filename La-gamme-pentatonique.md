@@ -9,3 +9,5 @@ C'est amusant : il n'y a plus d'écart minimal d'un demi ton entre note maintena
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/pentantonique.png)
 
 C'est très ludique pour jouer du Jazz au piano : vous pouvez jouer toutes ces notes dans n'importe quel ordre en ajoutant une note de blues (mi bémol) rapide pour rompre l'harmonie
+
+![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/penta.png)
