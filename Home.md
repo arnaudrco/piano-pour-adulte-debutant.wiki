@@ -52,7 +52,7 @@ Les transpositions de gamme sont difficiles. Nous pouvons par contre les représ
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
 
-Avec 1 bemol (b) noté en jaune en notant toujours en rouge les touches avec un écart d'un demi-ton . 
+Avec 1 bemol (b) noté en jaune et en rouge les touches avec un écart d'un demi-ton . 
 
 ![bemol](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
 
