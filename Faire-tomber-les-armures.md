@@ -57,6 +57,6 @@ En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches 
 
 Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) 
 
-vous pouvez maintenant faire vous meme votre échelle à la main
+vous pouvez maintenant faire vous meme vos échelles à la main : pour jouer "bella ciao" avec 2 bémols commencer à jouer EABC
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle.png)
