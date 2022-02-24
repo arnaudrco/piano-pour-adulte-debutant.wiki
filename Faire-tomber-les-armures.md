@@ -17,7 +17,7 @@ Dans l'ordre, nous remplaçons Fa, Do, Sol, Ré par les touches noires Fa dièse
 
 Pour les armures "b", nous remplaçons Si, Mi, La, Ré par les touches noires Si bémol, Mi bémol, La bémol, Ré bémol
 
-Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique sous Deezer avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
+Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique pour un DJ avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
 
 # Comment jouer facilement une partition sans dièse ?
 
