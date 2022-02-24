@@ -56,4 +56,8 @@ En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches 
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png)
 
-Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
+Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) 
+
+vous pouvez maintenant faire vous meme votre échelle à la main
+
+![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle.png)
