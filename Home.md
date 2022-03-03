@@ -9,7 +9,7 @@ Sommaire:
 1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
 1. [notation ABCD](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
 1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
-
+1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
 
 ***
 
