@@ -28,7 +28,9 @@ C'est amusant : nous avons les deux doigts 1 et 5 toujours sur des touches blanc
 
 # Jouer avec les accords
 
-amusez vous à jouer des accords avec la gamme pentatonique, en enchaînant les 12 figures avec 1 premier élement de la pentatonique, 4 le 4eme et 5 le 5eme :
+amusez vous à jouer des accords avec la gamme 145, en enchaînant les 12 figures avec 1 premier élément, 4 le 4eme et 5 le 5eme :
+
+pour la gamme de Do : 1=Do, 4=Fa, 5=Sol
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/145.png)
 
