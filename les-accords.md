@@ -25,3 +25,11 @@ accord Sol mineur
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/sol-mineur.png)
 
 C'est amusant : nous avons les deux doigts 1 et 5 toujours sur des touches blanches pour les accords Do Ré Mi Fa Sol et La  
+
+# Jouer avec les accords
+
+amusez vous à jouer des accords avec la gamme pentatonique
+
+amusez vous à enchaîner des accords : ré et la vont très bien ensemble 
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/re-majeur.png)
