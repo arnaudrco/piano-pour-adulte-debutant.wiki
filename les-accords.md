@@ -4,7 +4,7 @@ La coordination des 2 mains est difficile mais vous pouvez vous amuser à jouer 
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-do.png)
 
-avec notre échelle réguliére, nous avons un accord majeur avec un espacement de 3 demi-tons puis 2 demi-tons
+avec notre échelle régulière, nous avons un accord majeur avec un espacement de 3 demi-tons puis 2 demi-tons
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-majeur.png)
 
@@ -12,4 +12,4 @@ Et nous avons un accord mineur avec un espacement de 2 demi-tons puis 3 demi-ton
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-mineur.png)
 
-Simple ?
+Vous pouvez vous amuser à faire la même chose avec toutes les autres notes !
