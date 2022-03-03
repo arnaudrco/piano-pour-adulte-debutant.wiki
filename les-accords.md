@@ -12,4 +12,10 @@ Et nous avons un accord mineur avec un espace de 2 demi-tons puis 3 demi-tons
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-mineur.png)
 
-Vous pouvez vous amuser à faire la même chose avec toutes les autres notes !
+Vous pouvez vous amuser à faire la même chose avec toutes les autres notes ! Pour un Sol Majeur :
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/sol-majeur.png)
+
+accord Sol mineur avec un espace de 2 demi-tons puis 3 demi-tons
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/sol-mineur.png)
