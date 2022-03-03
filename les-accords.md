@@ -3,3 +3,13 @@ les accords
 La coordination des 2 mains est difficile mais vous pouvez vous amuser à jouer des accords de la main gauche pour accompagner la mélodie à la la main droite pour les droitiers
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-do.png)
+
+avec notre échelle réguliére, nous avons un accord majeur avec un espacement de 3 demi-tons puis 2 demi-tons
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-majeur.png)
+
+Et nous avons un accord mineur avec un espacement de 2 demi-tons puis 3 demi-tons
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/accord-mineur.png)
+
+Simple ?
