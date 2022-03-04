@@ -10,6 +10,7 @@ Sommaire:
 1. [notation ABCD](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
 1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
 1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
+1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
 ***
 
