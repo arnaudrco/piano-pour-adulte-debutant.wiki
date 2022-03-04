@@ -10,4 +10,4 @@ Changer de tonalité pour jouer plus aiguë
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage2.png)
 
-Nous avons décalé d'un ton : amusez vous à faire d'autres décalages pour retrouver les [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
+Nous avons décalé d'un ton : amusez vous à faire d'autres décalages pour faire tomber les [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures) !
