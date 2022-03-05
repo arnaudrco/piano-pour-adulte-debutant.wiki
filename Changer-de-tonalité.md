@@ -1,4 +1,4 @@
-Changer de tonalité en décalant les notes vers la droite ou vers la gauche 
+Changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage.png)
 
