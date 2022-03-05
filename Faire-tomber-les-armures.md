@@ -1,5 +1,6 @@
-Jouez avec les motifs des pavés rouges ! 
-![echelle](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png)
+Jouez avec les motifs des [pavés rouges](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png) ! 
+
+![pavés](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#jouez-avec-les-pav%C3%A9s-rouges
 
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes en changeant de [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
