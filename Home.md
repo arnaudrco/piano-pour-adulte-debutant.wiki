@@ -51,6 +51,8 @@ Pour la valse de Chostakovitch par exemple, nous commençons par un mi au lieu d
 
 Certains claviers ont un réglage de la tonalité par pas (un demi-ton) pour m'ajuster avec les autres instruments et je garde ma partition la plus facile.
 
+# Jouez sans bémols
+
 Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est très ludique.
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
@@ -67,6 +69,6 @@ Avec 3 bemols (bbb)
 
 ![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebbb.png)
 
-C'est amusant : nous pouvons faire coincider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
+C'est amusant : nous pouvons faire coïncider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
 
 [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
