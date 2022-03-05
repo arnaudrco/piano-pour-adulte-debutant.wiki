@@ -1,3 +1,3 @@
-Jouez avec la gamme de Do Majeur ! Les touches noires du clavier sont une échelle qui peut glisser de gauche à droite pour changer la tonalité
+Jouez avec les motifs des pavés rouges et des barreaux noirs ! Les touches noires du clavier sont une échelle qui peut glisser de gauche à droite en changeant de [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
 ![echelle](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-do.png)
