@@ -8,6 +8,6 @@ Mi >> Mi bémol
 
 ![mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/do-mineur.png)
 
-C'est triste, le son est plus mélancolique et nous avons perdu notre échelle ! Mais que la musique est belle et il est amusant d'alterner les [accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords) pour jouer en mode mineur ou en mode Majeur pour jouer "Hit The Road Jack" : Gm F Eb D avec la [notation](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
+C'est triste, le son est plus mélancolique et nous avons perdu notre échelle ! Mais que la musique est belle et il est amusant d'alterner les [accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords) pour jouer en mode mineur ou en mode Majeur pour "Hit The Road Jack" : Gm F Eb D avec la [notation ABCD](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
 
 
