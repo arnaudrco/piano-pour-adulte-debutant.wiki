@@ -50,7 +50,7 @@ pour la main gauche : le doigt 5 est un Mi
 
 L’oreille est sensible à l’écart entre les notes. Nous avons représenté les notes sur une réglette. 
 
-Ce qui est étonnant, c’est qu’une même mélodie peut être jouée avec une tonalité différente : nous pouvons faire glisser notre réglette horizontalement et retrouver la même mélodie !
+Ce qui est amusant, c’est qu’une même mélodie peut être jouée avec une tonalité différente : nous pouvons faire glisser notre réglette horizontalement et retrouver la même mélodie !
 
 Nous avons représenté 3 réglettes : celle de notre gamme en Do majeur sans armure donc ; puis la gamme en Sol majeur ou nous jouons à la place du Fa la note Fa# ; enfin la gamme Fa majeur ou nous jouons à la place du Si la note Si bémol
 
