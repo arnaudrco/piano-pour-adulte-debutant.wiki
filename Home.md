@@ -68,6 +68,6 @@ Avec 3 bemols (bbb)
 
 ![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebbb.png)
 
-C'est amusant : nous pouvons faire coïncider la note ré (bbb), la (bb) et mi (b) avec la note si de la gamme do majeur et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
+C'est amusant : en vertical, nous pouvons faire coïncider la note ré (bbb), la (bb) et mi (b) avec la note si de la première ligne et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
 
 [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
