@@ -12,6 +12,7 @@ Sommaire:
 1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
 1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
+1. [Tables pour connaitre la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables
 
 ***
 
