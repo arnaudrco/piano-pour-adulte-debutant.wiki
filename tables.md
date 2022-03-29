@@ -1,4 +1,4 @@
-# Supprimer les bémols
+# Par quelle note commencer si j'ai une armure avec des bémols ?
 
 un bémol
 
@@ -12,7 +12,7 @@ trois bémols
 
 ![b](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/bbb.png)
 
-# Supprimer les dièzes
+# Par quelle note commencer si j'ai une armure avec des dièzes ?
 
 un dièze
 
