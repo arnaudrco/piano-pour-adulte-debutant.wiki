@@ -20,8 +20,6 @@ un dièze
 
 ![d](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/d.png)
 
-Pour des partitions avec des armures plus chargées, prenez plutôt les touches noires et regardez les quelques touches blanches restantes ! Vous pouvez vous amuser à faire d'autres tables de correspondances
-
 deux dièzes
 
 ![dd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dd.png)
@@ -29,3 +27,5 @@ deux dièzes
 trois dièzes
 
 ![ddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/ddd.png)
+
+Pour des partitions avec des armures plus chargées, prenez plutôt les touches noires et regardez les touches blanches restantes ! Vous pouvez vous amuser à faire d'autres tables de correspondances
