@@ -43,7 +43,7 @@ c'est possible : je peux commencer par un fa en jouant le si bémol
 
 # Comment choisir la note la plus facile ?
 
-En sautant de quelques touches : Pour une partition avec un dièse, nous sautons en montant de 3 touches, avec un bémol en descendant de 3 touches, avec trois dièses, nous sautons en montant de 2 touches, avec un trois bémols en descendant de 2 touches
+En décalant de quelques touches avec la [table](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) : Pour une partition avec un dièse, nous sautons en montant de 3 touches, avec un bémol en descendant de 3 touches, avec trois dièses, nous sautons en montant de 2 touches, avec un trois bémols en descendant de 2 touches
 
 Pour la valse de Chostakovitch par exemple, nous commençons par un mi au lieu d'un sol ; il se trouve juste la ligne en dessous ; il ne reste plus que quelques touches noires maintenant en suivant les indications de la partition pour les dièses ajoutés et les bémols supprimés. Amusant n'est-ce pas ? 
 
