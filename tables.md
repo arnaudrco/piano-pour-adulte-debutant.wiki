@@ -1,4 +1,4 @@
-voici les premières tables pour faire tomber les armures 
+voici les premières tables pour [faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
 
 # Par quelle note commencer si j'ai une armure avec des bémols ?
 
