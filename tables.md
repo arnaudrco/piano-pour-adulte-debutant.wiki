@@ -20,21 +20,21 @@ quatre bémols
 
 (...)
 
-# Par quelle note commencer si j'ai une armure avec des dièzes ?
+# Par quelle note commencer si j'ai une armure avec des dièses ?
 
-un dièze
+un dièse
 
 ![d](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/d.png)
 
-deux dièzes
+deux dièses
 
 ![dd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dd.png)
 
-trois dièzes
+trois dièses
 
 ![ddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/ddd.png)
 
-quatre dièzes
+quatre dièses
 
 ![dddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dddd.png)
 
