@@ -18,6 +18,8 @@ quatre bémols
 
 ![b](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/bbbb.png)
 
+(...)
+
 # Par quelle note commencer si j'ai une armure avec des dièzes ?
 
 un dièze
@@ -35,5 +37,7 @@ trois dièzes
 quatre dièzes
 
 ![dddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dddd.png)
+
+(...)
 
 Pour des partitions avec des armures plus chargées, prenez plutôt les touches noires et regardez les touches blanches restantes ! Vous pouvez vous amuser à faire d'autres tables de correspondances
