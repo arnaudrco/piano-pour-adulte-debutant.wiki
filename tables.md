@@ -44,6 +44,5 @@ quatre dièses
 
 ![dddd](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/dddd.png)
 
-(...)
 
-Pour des partitions avec des armures plus chargées, prenez plutôt les touches noires et regardez les touches blanches restantes ! Vous pouvez vous amuser à faire d'autres tables de correspondances
+Pour des partitions avec des armures plus chargées, prenez plutôt les touches noires et regardez les touches blanches restantes ! Vous pouvez vous amuser à faire d'autres tables de correspondances pour les armures qui sont plus rares.
