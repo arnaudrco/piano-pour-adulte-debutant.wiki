@@ -20,6 +20,10 @@ quatre bémols
 
 (...)
 
+six bémols
+
+![b](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/bbbbbb.png)
+
 # Par quelle note commencer si j'ai une armure avec des dièses ?
 
 un dièse
