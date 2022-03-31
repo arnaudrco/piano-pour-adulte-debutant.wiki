@@ -18,7 +18,9 @@ quatre bémols
 
 ![b](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/bbbb.png)
 
-(...)
+cinq bémols
+
+![b](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/bbbbb.png)
 
 six bémols : il ne reste que la note Fa blanche
 
