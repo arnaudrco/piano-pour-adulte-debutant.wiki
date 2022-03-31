@@ -18,7 +18,7 @@ Sommaire:
 
 # Partition 
 
-Comment trouver la partition la plus simple ? Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
+Comment trouver la partition la plus simple ? Regarder les correspondances des notes dans la [table](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) pour commencer par la note la plus facile. Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/chansons.png)
 
