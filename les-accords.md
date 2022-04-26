@@ -37,3 +37,7 @@ pour la gamme de Do : 1=Do, 4=Fa, 5=Sol
 amusez vous à enchaîner des accords : ré et la vont très bien ensemble 
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/re-majeur.png)
+
+une chanson et ses accords
+
+![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.png)
