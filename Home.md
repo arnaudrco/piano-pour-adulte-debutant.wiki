@@ -71,4 +71,10 @@ Avec 3 bemols (bbb)
 
 C'est amusant : en vertical, nous pouvons faire coïncider la note ré (bbb), la (bb) et mi (b) avec la note si de la première ligne et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
 
+# Jouez sans partitions
+
+Pour aller plus loin, amusez vous avec les accords : une chanson peut aussi se jouer avec une mélodie simple et des accords 
+
+![le-petit-oiseau](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-petit-oiseau.png)
+
 [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
