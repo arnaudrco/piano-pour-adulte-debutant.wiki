@@ -38,7 +38,7 @@ amusez vous à enchaîner des accords : ré et la vont très bien ensemble
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/re-majeur.png)
 
-# Jouer une chanson et ses accords
+# Jouer sans partition
 
 Pour aller plus loin, amusez vous avec les accords : une chanson se joue en notant la mélodie sur un coin de la feuille et les accords sur les paroles
 
