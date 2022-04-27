@@ -73,7 +73,7 @@ C'est amusant : en vertical, nous pouvons faire coïncider la note ré (bbb), la
 
 # Jouez sans partitions
 
-Pour aller plus loin, amusez vous avec les accords : une chanson peut aussi se jouer avec une mélodie simple et des accords 
+Pour aller plus loin, amusez vous avec les [accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords) : une chanson peut aussi se jouer avec une mélodie simple et des accords 
 
 ![le-petit-oiseau](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-petit-oiseau.png)
 
