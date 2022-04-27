@@ -12,13 +12,13 @@ Sommaire:
 1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
 1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
-1. [Tables pour connaitre la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
+1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
 
 ***
 
 # Partition 
 
-Comment trouver la partition la plus simple ? Regarder les correspondances des notes dans la [table](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) pour commencer par la note la plus facile suivant votre partition. Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
+Comment trouver la partition la plus simple ? Vous pouvez [faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures) Regarder les correspondances des notes dans la [table](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) pour commencer par la note la plus facile suivant votre partition. Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
 
 ![Chansons pour enfants](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/chansons.png)
 
