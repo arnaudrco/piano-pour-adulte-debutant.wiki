@@ -77,4 +77,6 @@ Pour aller plus loin, amusez vous avec les [accords](https://github.com/arnaudrc
 
 ![le-petit-oiseau](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-petit-oiseau.png)
 
+https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.mp3
+
 Allez plus loin pour [faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
