@@ -8,6 +8,6 @@ Comment repérer les notes pour les jouer sur le clavier ? [Le petit manuel prat
 
 # faire des exercices tous les jours 
 
-[Les exercices du site](https://www.piano-tuto.com/apprendre-a-lire-la-clef-de-sol-et-la-clef-de-fa.html#:~:text=points%20de%20rep%C3%A8res%20!-,Les%20notes%20rep%C3%A8res,soit%20en%20clef%20de%20Fa) sont téléchargeables ici
+[Les exercices](https://www.piano-tuto.com/apprendre-a-lire-la-clef-de-sol-et-la-clef-de-fa.html#:~:text=points%20de%20rep%C3%A8res%20!-,Les%20notes%20rep%C3%A8res,soit%20en%20clef%20de%20Fa) sont téléchargeables ici
 
 https://www.piano-tuto.com/wp-content/uploads/2020/10/Exercices-notes-repe%CC%80res-clefs-SolFa.pdf
