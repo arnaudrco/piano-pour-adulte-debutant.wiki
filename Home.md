@@ -82,8 +82,6 @@ Merci à Philippe de Bures pour l'extrait "comme-t-es-presse"  de la chanson "le
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/comme-t-es-presse.mp3
 
-da-dou-ron-ron
-
 ![le-petit-oiseau](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.png)
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.mp3
