@@ -78,7 +78,7 @@ Pour aller plus loin, amusez vous avec les [accords](https://github.com/arnaudrc
 
 ![le-petit-oiseau](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-petit-oiseau.png)
 
-Merci à Philippe de Bures pour l'extrait "comme-t-es-presse"  de la chanson "le petit oiseau"
+Merci à Philippe de Bures pour l'extrait "comme-t-es-presse"  de la chanson "le petit oiseau" et "da-dou-ron-ron"
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/comme-t-es-presse.mp3
 
