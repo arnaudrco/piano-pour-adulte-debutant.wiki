@@ -2,7 +2,7 @@ C'est difficile ! Les écoles de musique sont de bon conseil et proposent d'util
 
 # la clef de Sol et de Fa
 
-Comment repérer les notes pour les jouer sur le clavier ? [Le petit manuel pratique de Georges Dandelot]( https://www.laflutedepan.com/partition/73698/georges-dandelot-manuel-pratique-pour-l-etude-des-cles-:-sol-fa-et-ut-ancienne-edition-solfege-formation-musicale.html?gclid=Cj0KCQjwreT8BRDTARIsAJLI0KKEjZNt7bb5GGfUanmZlC-x5wLN37NgS2Bu7pkUgbOCrFThwsB17Y8aAjYCEALw_wcB) recommande d'apprendre à lire la clef de Sol et la clef de Fa 
+Comment repérer les notes pour les jouer sur le clavier ? [Le petit manuel pratique de Georges Dandelot]( https://www.laflutedepan.com/partition/73698/georges-dandelot-manuel-pratique-pour-l-etude-des-cles-:-sol-fa-et-ut-ancienne-edition-solfege-formation-musicale.html?gclid=Cj0KCQjwreT8BRDTARIsAJLI0KKEjZNt7bb5GGfUanmZlC-x5wLN37NgS2Bu7pkUgbOCrFThwsB17Y8aAjYCEALw_wcB) recommande d'apprendre à lire la clef de Sol (Sol Do Sol Do portée en haut pour la main droite) et la clef de Fa (Fa Do Fa Do en bas pour la main gauche)
 
 ![Visio](https://github.com/arnaudrco/exemples/blob/main/piano.png)
 
