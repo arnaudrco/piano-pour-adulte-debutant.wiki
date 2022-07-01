@@ -12,6 +12,10 @@ Comment repérer les notes pour les jouer sur le clavier ? [Le petit manuel prat
 
 https://www.piano-tuto.com/wp-content/uploads/2020/10/Exercices-notes-repe%CC%80res-clefs-SolFa.pdf
 
+![Visio](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/misterioso.pdf)
+
+https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/misterioso.pdf
+
 Maintenant vous pouvez jouer en supprimant les [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) !
 
 
