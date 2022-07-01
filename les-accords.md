@@ -43,3 +43,9 @@ amusez vous à enchaîner des accords : ré et la vont très bien ensemble
 Pour aller plus loin, amusez vous avec les accords : une chanson se joue en notant la mélodie sur un coin de la feuille et les accords sur les paroles
 
 ![accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.png)
+
+https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.mp3
+
+Maintenant, un peu de Jazz 
+
+https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/jazz.mp3
