@@ -13,7 +13,7 @@ Sommaire:
 1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
 1. [Lire les notes](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Lire-les-notes)
-1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet
+1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
 1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
 
 ***
