@@ -10,7 +10,7 @@ J'ai commencé par marquer un petit rectangle rouge pour les 2 notes extrêmes  
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e56d0e16-d940-4c0f-9b2c-e53409d08b47)
 
-je repère les groupes de notes [ici](https://dechiffrerpiano.fr/bases)
+je peux repérer des groupes de 2 ou 3 notes dans le  [déchiffrage](https://dechiffrerpiano.fr/bases)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
 
