@@ -30,9 +30,11 @@ Au centre j'ai le do (C)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/4970fe7c-1bc5-49b5-baed-60862aa11f0d)
 
-Et je retrouve un "ace" en recommençant à droite comme à gauche ; le do C correspond aux 2 extrémités de ce petit clavier dans le carré
+Et je retrouve un "ace" en recommençant à droite comme à gauche ; le do C correspond aux 2 extrémités de ce clavier de voyage dans le grand rectangle hachuré
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/403f28eb-2801-4f43-a4d7-58c2982b19a4)
+
+le déchiffrage d'une partition est difficile pour un débutant adulte ; on peut aussi faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour [changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9) ;  cette simple représentation visuelle m'a donné un repérage assez rapide des notes
 
 # Partition 
 
