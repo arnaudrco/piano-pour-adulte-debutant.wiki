@@ -18,6 +18,11 @@ Voici les notes repérées
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/970955db-6e04-41dd-9600-7bff75ed2c87)
 
+Les deux rectangles représentent G sur la portée de la main gauche et F sur la main droite
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/32748ffc-ecca-4ebc-a0f2-d684052aa060)
+
+
 
 # Partition 
 
