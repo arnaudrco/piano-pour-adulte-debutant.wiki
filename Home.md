@@ -22,15 +22,17 @@ Les deux rectangles rouges représentent G sur la portée de la main gauche et F
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/32748ffc-ecca-4ebc-a0f2-d684052aa060)
 
-Au centre j'ai le do (C) exactement entre mes deux doigts pour faire un "ace"
+Les notes du milieu entre mes deux pouces forment un "ace"
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ea434202-a244-46d4-9726-1f290dee0979)
-@
+
+Au centre j'ai le do (C) 
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/4970fe7c-1bc5-49b5-baed-60862aa11f0d)
+
 Et je retrouve un "ace" en recommençant à droite comme à gauche ; le do C correspond aux 2 extrémités de ce petit clavier dans le carré
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/403f28eb-2801-4f43-a4d7-58c2982b19a4)
-
-
 
 # Partition 
 
