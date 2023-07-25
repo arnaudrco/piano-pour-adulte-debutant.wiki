@@ -6,13 +6,13 @@ Comment retrouver toutes les notes ? La position de la grille du solfège sur un
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b652a3a-864f-4e2f-9d5a-509379b3202c)
 
-je repère les groupes de notes [ici](https://dechiffrerpiano.fr/bases)
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
-
 J'ai commencé par marqué un point rouge pour les 2 notes extrêmes pour ce modèle réduit très pratique pour le voyage. 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e56d0e16-d940-4c0f-9b2c-e53409d08b47)
+
+je repère les groupes de notes [ici](https://dechiffrerpiano.fr/bases)
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
 
 # Partition 
 
