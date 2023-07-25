@@ -2,7 +2,7 @@ Partition sans armure et chanson sans partition !
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Comment retrouver toutes les notes ? La position de la grille du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
+Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b652a3a-864f-4e2f-9d5a-509379b3202c)
 
@@ -13,6 +13,11 @@ J'ai commencé par marqué un point rouge pour les 2 notes extrêmes pour ce mod
 je repère les groupes de notes [ici](https://dechiffrerpiano.fr/bases)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
+
+Voici les notes repérées
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/970955db-6e04-41dd-9600-7bff75ed2c87)
+
 
 # Partition 
 
