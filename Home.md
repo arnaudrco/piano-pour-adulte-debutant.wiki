@@ -14,7 +14,7 @@ je repère les groupes de notes [ici](https://dechiffrerpiano.fr/bases)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
 
-Voici les notes repérées
+Voici les notes extrêmes pour la clé de Fa et la clé de Sol :
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/970955db-6e04-41dd-9600-7bff75ed2c87)
 
@@ -25,8 +25,10 @@ Les deux rectangles rouges représentent G sur la portée de la main gauche et F
 Au centre j'ai le do (C) exactement entre mes deux doigts pour faire un "ace"
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ea434202-a244-46d4-9726-1f290dee0979)
+@
+Et je retrouve un "ace" en recommençant à droite comme à gauche ; le do C correspond aux 2 extrémités de ce petit clavier dans le carré
 
-Et je retrouve un "ace" en recommençant à droite comme à gauche
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/403f28eb-2801-4f43-a4d7-58c2982b19a4)
 
 
 
