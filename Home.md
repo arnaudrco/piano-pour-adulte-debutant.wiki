@@ -12,7 +12,7 @@ Comment retrouver toutes les notes ? La position de la "grille" (portée main dr
 
 J'ai commencé par marquer un petit rectangle rouge pour les 2 notes extrêmes  ( fa ou F pour la portée main droite et sol ou G portée main gauche) pour ce modèle réduit très pratique pour le voyage. 
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e56d0e16-d940-4c0f-9b2c-e53409d08b47)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cae8208a-5a91-45ad-ac5a-e7592c876f34)
 
 je peux repérer des groupes de 2 ou 3 notes dans le  [déchiffrage](https://dechiffrerpiano.fr/bases)
 
