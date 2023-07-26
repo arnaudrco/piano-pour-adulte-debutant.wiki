@@ -2,6 +2,10 @@ Partition sans armure et chanson sans partition !
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+Vous avez envie de faire du piano mais vous en avez jamais joué ? Un piano dort dans votre cave ? Apprendre toutes les notes fait peur ? J'ai tenté l'expérience !
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b679d27-3678-438b-8919-8f92b7e93d49)
+
 Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b652a3a-864f-4e2f-9d5a-509379b3202c)
