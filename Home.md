@@ -20,7 +20,7 @@ je peux repérer des groupes de 2 ou 3 notes dans le  [déchiffrage](https://dec
 
 Voici les notes extrêmes pour la clé de Fa et la clé de Sol :
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/970955db-6e04-41dd-9600-7bff75ed2c87)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/b191ce54-99f5-4861-b5f9-8b3929af5b73)
 
 En prenant comme repère mes deux auriculaires, les deux rectangles rouges représentent G sur la portée de la main gauche et F sur la main droite
 
