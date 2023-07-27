@@ -16,10 +16,6 @@ J'ai commencé par mettre 2 gommettes rouges ( 2 petits rectangles pour les 2 no
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cae8208a-5a91-45ad-ac5a-e7592c876f34)
 
-je peux repérer des groupes de 2 ou 3 notes dans le  [déchiffrage](https://dechiffrerpiano.fr/bases)
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
-
 En prenant comme repère mes deux auriculaires, les deux rectangles rouges représentent G sur la portée de la main gauche et F sur la main droite. 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/32748ffc-ecca-4ebc-a0f2-d684052aa060)
@@ -41,6 +37,10 @@ le déchiffrage d'une partition est difficile pour un débutant adulte ; on peut
 Plutôt que de coller des gommettes, je propose de peindre mentalement chaque doigt avec des couleurs pour [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8fbfa350-173a-4fbf-b085-275bd2f5b9bf)
+
+D'autres méthodes existent : je peux repérer des groupes de 2 ou 3 notes pour le [déchiffrage](https://dechiffrerpiano.fr/bases). Le but est de s'amuser en expérimentant pour le plaisir des oreilles. Bonne musique !
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
 
 # Partition 
 
