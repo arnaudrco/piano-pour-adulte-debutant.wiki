@@ -1,4 +1,4 @@
-Changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
+Je peux faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour changer-de-tonalité : plus grave ou plus aiguë. Ce n'est pas facile pour respecter la mélodie et ajouter des demi-tons. Je propose une méthode visuelle.  Comment changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage.png)
 
