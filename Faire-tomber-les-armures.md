@@ -1,6 +1,4 @@
-Jouez avec les motifs des [pavés rouges](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#jouez-avec-les-pav%C3%A9s-rouges) ! 
 
-![paves](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png)
 
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes en changeant de [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
@@ -58,4 +56,22 @@ En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches 
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png) 
 
-Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
+Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) ou suivre les [pavés rouges](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#jouez-avec-les-pav%C3%A9s-rouges) 
+
+![paves](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png)
+
+Pages connexes :
+
+1. [Trouver la bonne partition](#Partition)
+1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
+1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
+1. [notation alphabétique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)
+1. [La gamme pentatonique](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/La-gamme-pentatonique)
+1. [Les accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords)
+1. [Changer de tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+1. [Majeur et mineur](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Majeur-et-mineur)
+1. [Lire les notes](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Lire-les-notes)
+1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
+1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
