@@ -8,7 +8,7 @@ Vous avez envie de faire du piano mais vous en avez jamais joué ? Un piano dort
 
 Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b652a3a-864f-4e2f-9d5a-509379b3202c)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35f23c81-8c4a-4149-a226-4ef5a518f8b8)
 
 J'ai commencé par marquer un petit rectangle rouge pour les 2 notes extrêmes  ( fa ou F pour la portée main droite et sol ou G portée main gauche) pour ce modèle réduit très pratique pour le voyage. 
 
