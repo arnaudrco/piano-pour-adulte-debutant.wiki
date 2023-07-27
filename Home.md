@@ -12,7 +12,7 @@ Pour débuter certains propose des gommettes à coller avec le nom des touches. 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35f23c81-8c4a-4149-a226-4ef5a518f8b8)
 
-J'ai commencé par marquer un petit rectangle rouge pour les 2 notes extrêmes  ( fa ou F pour la portée main droite et sol ou G portée main gauche) pour ce modèle réduit très pratique pour le voyage. 
+J'ai commencé par mettre 2 gommettes rouges ( 2 petits rectangles pour les 2 notes extrêmes  : fa ou F pour la portée main droite et sol ou G portée main gauche sur ce modèle de clavier très pratique pour le voyage. 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cae8208a-5a91-45ad-ac5a-e7592c876f34)
 
