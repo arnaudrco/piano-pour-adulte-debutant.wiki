@@ -126,4 +126,4 @@ Pages connexes :
 1. [Triolet](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Triolet)
 1. [Tables pour connaître la note pour commencer](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables)
 
-Allez plus loin pour [faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
