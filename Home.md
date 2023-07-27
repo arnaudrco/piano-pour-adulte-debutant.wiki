@@ -6,7 +6,9 @@ Vous avez envie de faire du piano mais vous en avez jamais joué ? Un piano dort
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8b679d27-3678-438b-8919-8f92b7e93d49)
 
-Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
+# Un cadre pour le clavier
+
+Pour débuter certains propose des gommettes à coller avec le nom des touches. Comment encadrer toutes ces notes ? Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35f23c81-8c4a-4149-a226-4ef5a518f8b8)
 
@@ -22,11 +24,7 @@ Voici les notes extrêmes pour la clé de Fa et la clé de Sol :
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/b191ce54-99f5-4861-b5f9-8b3929af5b73)
 
-En prenant comme repère mes deux auriculaires, les deux rectangles rouges représentent G sur la portée de la main gauche et F sur la main droite
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/32748ffc-ecca-4ebc-a0f2-d684052aa060)
-
-Les notes du milieu entre mes deux pouces forment un "ace"
+En prenant comme repère mes deux auriculaires, les deux rectangles rouges représentent G sur la portée de la main gauche et F sur la main droite. Les notes du milieu entre mes deux pouces forment un "ace"
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ea434202-a244-46d4-9726-1f290dee0979)
 
@@ -39,6 +37,10 @@ Et je retrouve un "ace" en recommençant à droite comme à gauche ; le do C cor
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/403f28eb-2801-4f43-a4d7-58c2982b19a4)
 
 le déchiffrage d'une partition est difficile pour un débutant adulte ; on peut aussi faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour [changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9) ;  cette simple représentation visuelle m'a donné un repérage assez rapide des notes
+
+Plutôt que de coller des gommettes, je propose de peindre mentalement chaque doigt avec des couleurs pour [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/8fbfa350-173a-4fbf-b085-275bd2f5b9bf)
 
 # Partition 
 
