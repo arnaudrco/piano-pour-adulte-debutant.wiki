@@ -8,7 +8,8 @@ Sur notre clavier, les touches noires sont toutes petites : ce n'est pas juste !
 
 Nous allons étirer le clavier pour représenter les touches blanches et les touches noires avec une même dimension pour faire une touche uni-genre "blanche-noire"
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5914a5f7-15d4-4119-ab77-41d049ff4283)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/f77fde28-8cb1-46b5-9cdf-f29d5551aeb8)
+
 
 Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste André Manoukian ! Savez-vous que Pythagore a créé la gamme à douze notes en s’inspirant des pyramides d’Égypte ? Emission sur-les-routes-de-la-musique sur France Inter [source](https://www.radiofrance.fr/franceinter/podcasts/sur-les-routes-de-la-musique)
 
@@ -16,7 +17,7 @@ Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entr
 
 # Jouons avec notre clavier étiré
 
-La musique est faite de dissymétrie : notre clavier étiré est devenu tout plat si nous jouons toutes les touches blanche-noire les une après les autres. Quelque soit la position de départ, nous avons la même "mélodie" alors que la gamme do ré mi fa sol est si agréable. Mais cela va nous faciliter le décalage des mélodies par exemple commencer par un ré pour faire des transpositions musicales
+La musique est faite de dissymétrie : notre clavier étiré est devenu tout plat si nous jouons toutes les touches blanche-noire les unes après les autres. Quelque soit la position de départ, nous avons la même "mélodie" alors que la gamme do ré mi fa sol est si agréable. Mais cela va nous faciliter le décalage des mélodies par exemple commencer par un ré pour faire des transpositions musicales
 
 Je peux faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour changer-de-tonalité : plus grave ou plus aiguë. Ce n'est pas facile pour respecter la mélodie et ajouter des demi-tons. Je propose une méthode visuelle.  Comment changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
 
