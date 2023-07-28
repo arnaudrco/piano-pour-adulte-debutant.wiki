@@ -1,5 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Étirons le clavier
+
+Sur notre clavier, les touches noires sont toutes petites : ce n'est pas juste !
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/fc63771f-ea16-43dd-9211-3e0286abe03e)
+
+Nous allons étirer le clavier pour représenter les touches blanches et les touches noires avec une même dimension
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5914a5f7-15d4-4119-ab77-41d049ff4283)
+
+Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste Alain Manoukian !
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cb8880b2-5f75-47ee-999c-9e371c5e39a1)
+
+# Jouons avec notre clavier étiré
+
 Je peux faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour changer-de-tonalité : plus grave ou plus aiguë. Ce n'est pas facile pour respecter la mélodie et ajouter des demi-tons. Je propose une méthode visuelle.  Comment changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage.png)
