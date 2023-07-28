@@ -14,6 +14,8 @@ Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entr
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cb8880b2-5f75-47ee-999c-9e371c5e39a1)
 
+Savez-vous que Pythagore a créé la gamme à douze notes en s’inspirant des pyramides d’Égypte ? L’émission sur-les-routes-de-la-musique sur France Inter à propos des est un régal [source](https://www.radiofrance.fr/franceinter/podcasts/sur-les-routes-de-la-musique)
+
 # Jouons avec notre clavier étiré
 
 La musique est faite de dissymétrie : notre clavier étiré est devenu tout plat si nous jouons toutes les touches blanche-noire les une après les autres. Quelque soit la position de départ, nous avons la même "mélodie" alors que la gamme do ré mi fa sol est si agréable. Mais cela va nous faciliter le décalage des mélodies par exemple commencer par un ré pour faire des transpositions musicales
