@@ -10,7 +10,7 @@ Nous allons étirer le clavier pour représenter les touches blanches et les tou
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5914a5f7-15d4-4119-ab77-41d049ff4283)
 
-Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste Alain Manoukian !
+Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste André Manoukian !
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cb8880b2-5f75-47ee-999c-9e371c5e39a1)
 
