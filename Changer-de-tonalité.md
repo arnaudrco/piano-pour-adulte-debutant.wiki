@@ -6,12 +6,11 @@ Sur notre clavier, les touches noires sont toutes petites : ce n'est pas juste !
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/fc63771f-ea16-43dd-9211-3e0286abe03e)
 
-Nous allons étirer le clavier pour représenter les touches blanches et les touches noires avec une même dimension pour faire une touche uni-genre "blanche-noire"
+Nous allons étirer le clavier pour représenter les touches blanches et les touches noires avec une même dimension pour faire une touche uni-genre "blanche-noire". Nous avons des "ruptures" soulignées en rouge avec si/do et mi/fa qui rompent la symétrie.
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/f77fde28-8cb1-46b5-9cdf-f29d5551aeb8)
 
-
-Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste André Manoukian ! Savez-vous que Pythagore a créé la gamme à douze notes en s’inspirant des pyramides d’Égypte ? Emission sur-les-routes-de-la-musique sur France Inter [source](https://www.radiofrance.fr/franceinter/podcasts/sur-les-routes-de-la-musique)
+Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entre 2 touches blanche-noire a exactement la même valeur musicale de un demi-ton. Cela ne va pas faire plaisir au pianiste André Manoukian ! Savez-vous que Pythagore a créé la gamme à douze notes en s’inspirant des pyramides d’Égypte ? Émission sur-les-routes-de-la-musique sur France Inter [source](https://www.radiofrance.fr/franceinter/podcasts/sur-les-routes-de-la-musique)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/cb8880b2-5f75-47ee-999c-9e371c5e39a1)
 
