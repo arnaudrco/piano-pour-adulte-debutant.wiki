@@ -15,6 +15,14 @@ Nous pouvons faire une gamme à partir d'un Do ( Do, Ré, Mi, Sol, La avec une b
 C'est amusant : Nous pouvons faire une gamme à partir d'un Sol (Sol, La, Si, Ré, Mi avec une blue note Si bémol )
 
 Ou à partir d'un Fa (Fa, Sol, La, Do, Ré avec une blue note La bémol )
+Episode 2 – Pentatonique : La gamme pudique
+
+Que se passe-t-il si on enlève les deux notes sensibles dans une gamme ? Cela devient une gamme pentatonique, à 5 notes, bien sûr ! Elle existe depuis la nuit des temps, on la retrouve dans toutes les cultures et surtout le plus important : à elle seule, la gamme pentatonique relie toute l’humanité. Un peu de poésie… Merci André !  [source](https://riffx.fr/conseils/lecon-dandre-manoukian-episode-2-pentatonique-la-gamme-pudique/)
+
+Parmi les milliards de sons émis par la nature, au cœur des innombrables variations de fréquences qui agitent le monde, dans la cacophonie ambiante ou la symphonie de l’univers, depuis l’auditorium infiniment grand de l’espace où résonne la musique des planètes jusqu’aux dance floor sub-atomiques où l’électron fait sa danse du ventre autour du noyau, dans cette profusion acoustique, ce maelstrom sonore, des hommes ont sélectionné 5 notes pour communiquer , 5 petites notes qui défient la malédiction de Babel. [source](https://www.radiofrance.fr/franceinter/podcasts/sur-les-routes-de-la-musique)
+
+
+
 
 
 Pages connexes :
