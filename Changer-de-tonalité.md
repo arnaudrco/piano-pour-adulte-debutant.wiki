@@ -16,6 +16,8 @@ Maintenant, nous avons une nouvelle échelle. Avec cette échelle, l'espace entr
 
 # Jouons avec notre clavier étiré
 
+La musique est faite de dissymétrie : notre clavier étiré est devenu tout plat si nous jouons toutes les touches blanche-noire les une après les autres. Quelque soit la position de départ, nous avons la même "mélodie" alors que la gamme do ré mi fa sol est si agréable. Mais cela va nous faciliter le décalage des mélodies par exemple commencer par un ré pour faire des transpositions musicales
+
 Je peux faire des exercices de transposition pour jouer une mélodie simple en décalant les notes pour changer-de-tonalité : plus grave ou plus aiguë. Ce n'est pas facile pour respecter la mélodie et ajouter des demi-tons. Je propose une méthode visuelle.  Comment changer de tonalité en décalant vos [doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) vers la droite ou vers la gauche 
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage.png)
