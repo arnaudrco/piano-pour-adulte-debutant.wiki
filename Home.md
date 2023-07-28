@@ -50,7 +50,7 @@ Le clavier "maitre 49 touches" fait en réalité 50 touches avec 7x7 notes plus 
 
 ## grand clavier
 
-Le clavier "88 touches" fait exactement 88 touches avec 12x7 notes plus 3 : il commence en fait par le "A" note La : on récite l'alphabet et cette fois le DO est au centre
+Le clavier "88 touches" fait exactement 88 touches avec 12x7 notes plus 3 : il commence en fait par le "A" en [notation-ABCD](La https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)  : on récite l'alphabet et cette fois le DO est au centre
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e6f913ac-984f-4537-8c24-2f7ccc30c4a0)
 
