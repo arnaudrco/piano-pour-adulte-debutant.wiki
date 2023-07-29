@@ -123,6 +123,17 @@ https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/comme-t-es-pre
 
 https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/da-dou-ron-ron.mp3
 
+# Méthodes logiciels et partitions
+
+Pas facile de se repérer dans toutes les méthodes mais faites vous plaisir ! J'ai commencé par les livres de piano pour enfant et les accompagnements pour adulte débutant. Une méthode originale n'utilise que les noires. Ce sera plus facile pour jouer plus tard Les Touches noires en [Sol bémol Majeur - Vivace Frédéric Chopin Étude Opus 10 n°5](https://www.partitions-piano.fr/index.php/partitions-piano-classique/50-frederic-chopin/332-etude-opus-10-5)
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/d7a40cab-fe97-41ac-84cd-8778b5c0cb1f)
+
+Pour les logiciels j'utilise  [piano booster](https://www.pianobooster.org/download.html) ou musescore en version gratuite
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/958d5ef6-ad50-41db-b972-8a91f03b305b)
+
+Pour les partitions rechercher "chords" pour avoir des fichiers d'accords
 
 Pages connexes :
 
