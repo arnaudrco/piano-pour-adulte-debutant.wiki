@@ -129,11 +129,13 @@ Pas facile de se repérer dans toutes les méthodes mais faites vous plaisir ! J
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/d7a40cab-fe97-41ac-84cd-8778b5c0cb1f)
 
-Pour les logiciels j'utilise  [piano booster](https://www.pianobooster.org/download.html) ou musescore en version gratuite
+Pour les logiciels j'utilise  [piano booster](https://www.pianobooster.org/download.html) ou  [musescore](https://musescore.org/fr)en version gratuite
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/958d5ef6-ad50-41db-b972-8a91f03b305b)
 
-Pour les partitions rechercher "chords" pour avoir des fichiers d'accords
+Pour les partitions rechercher "chords" pour avoir des fichiers d'accords et le vieux site [quivapiano](https://quivapiano.e-monsite.com/)
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e7c78fcb-6fd6-4826-8b58-cc5966312969)
 
 Pages connexes :
 
