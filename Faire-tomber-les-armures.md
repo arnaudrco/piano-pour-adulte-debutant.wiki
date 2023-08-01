@@ -51,6 +51,11 @@ Avec 1 bemol (b) noté en jaune et en rouge les touches avec un écart d'un demi
 
 ![bemol](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
 
+A partir de la note mi, nous avons la même séquence. Le petit train a avancé 
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/1aa103f7-c6b1-4457-9c88-aca5b61e93ad)
+
+
 Avec 2 bemols (bb)
 
 ![avec 3 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebb.png)
