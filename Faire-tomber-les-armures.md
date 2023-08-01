@@ -18,9 +18,6 @@ Dans l'ordre, nous remplaçons Fa, Do, Sol, Ré, La, Mi, Si par les touches noir
 
 Pour les armures "b", nous remplaçons Si, Mi, La, Ré, Sol, Do, Fa par les touches noires Si bémol, Mi bémol ...
 
-Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique pour un DJ avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
-
-
 # Jouez sans bémols
 
 Pas facile d'expliquer les bémols sans image. Chaque groupe de 7 notes soit un octave est représenté par un wagon
@@ -108,6 +105,8 @@ En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches 
 Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) 
 
 ![paves](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png)
+
+Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique pour un DJ avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
 
 Pages connexes :
 
