@@ -23,6 +23,17 @@ Cette méthode ne remplace pas des cours de piano avec un professeur : son obje
 
 # Jouez sans bémols
 
+Nous allons écraser les touches noires du clavier
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/30450908-b34e-4721-b975-d55ca2536967)
+
+J'utilise un clavier spécial pour [Changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/7a143ae6-5d77-4be0-9c26-e4762bc6d4f7)
+
+
+
+
 Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est très ludique.
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
