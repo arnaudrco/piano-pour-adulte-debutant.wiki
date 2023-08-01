@@ -25,7 +25,7 @@ Cette méthode ne remplace pas des cours de piano avec un professeur : son obje
 
 Nous allons écraser les touches noires du clavier
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/30450908-b34e-4721-b975-d55ca2536967)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/b4af1dff-4eec-43f1-afaf-4b50bf564052)
 
 J'utilise un clavier spécial pour [Changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
