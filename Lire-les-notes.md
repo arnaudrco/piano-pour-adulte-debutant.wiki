@@ -2,6 +2,24 @@
 
 C'est difficile ! Les écoles de musique sont de bon conseil et proposent d'utiliser des repères et de faire des exercices 
 
+# Repérer les DO
+
+Il y a beaucoup de notes ? Pas pour un très jeune enfant qui adore sortir le clavier et jouer le "gros ours" en tapant le plus de touches ! Mais il repère très vite les octaves et les notes qui sonnent bien ensemble avec les tierces [des vagues ](http://quivapiano.adhelis.com/03romantique/ivanovich_vagues_d.pdf) : La seconde (pour deux noms de notes qui se suivent), la tierce, la carte, la quinte, la sixte, la septième, l’octave…
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5a213a23-6cf1-428d-ad17-765967555294)
+
+## clavier 49
+
+Le clavier "maitre 49 touches" fait en réalité 50 touches avec 7x7 notes plus 1 de DO à DO : 7 gammes complètes !
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e5705b50-4d1c-4538-9b95-23c9aeb2d0d0)
+
+## grand clavier
+
+Le clavier "88 touches" fait exactement 88 touches avec 12x7 notes plus 3 : il commence en fait par le "A" en [notation-ABCD](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)  : on récite l'alphabet et cette fois le DO est au centre
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e6f913ac-984f-4537-8c24-2f7ccc30c4a0)
+
 # la clef de Sol et de Fa
 
 Comment repérer les notes pour les jouer sur le clavier ? [Le petit manuel pratique de Georges Dandelot]( https://www.laflutedepan.com/partition/73698/georges-dandelot-manuel-pratique-pour-l-etude-des-cles-:-sol-fa-et-ut-ancienne-edition-solfege-formation-musicale.html?gclid=Cj0KCQjwreT8BRDTARIsAJLI0KKEjZNt7bb5GGfUanmZlC-x5wLN37NgS2Bu7pkUgbOCrFThwsB17Y8aAjYCEALw_wcB) recommande d'apprendre à lire la clef de Sol (Sol Do Sol Do à partir du haut pour la main droite) et la clef de Fa (Fa Do Fa Do en remontant pour la main gauche)
