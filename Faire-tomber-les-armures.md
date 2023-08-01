@@ -41,7 +41,7 @@ cela va devenir compliqué : nous avons une séquence régulière ; je vais util
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35c14ae9-46ec-4220-b4ee-6d0c3df0530c)
 
-les notes do ré mi .. si sont comme un petit train. Lorsque le train avance de 8 notes nous retrouvons l'octave suivant 
+les notes Do Ré Mi jusqu'à Si sont comme un petit train. Lorsque le train avance de 7 notes nous retrouvons l'octave suivant 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5bb82f67-2209-40e7-bd29-3f6be582f85f)
 
