@@ -23,15 +23,19 @@ Cette méthode ne remplace pas des cours de piano avec un professeur : son obje
 
 # Jouez sans bémols
 
+Pas facile d'expliquer les bémols sans image. Chaque groupe de 7 notes soit un octave est représenté par un wagon
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/1107ab87-af1a-4ad4-a138-26eaa7c0289b)
+
 Nous allons écraser les touches noires du clavier
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/b4af1dff-4eec-43f1-afaf-4b50bf564052)
 
-J'utilise un clavier spécial pour [Changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
+Les notes "écrasées" ont toutes un demi-ton d'écart et ma gamme mélodique en do majeur a disparu. J'utilise un clavier spécial pour [Changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/7a143ae6-5d77-4be0-9c26-e4762bc6d4f7)
 
-Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est très ludique.
+Je peux représenter visuellement une transpositions en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est mélodieuse.
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
 
