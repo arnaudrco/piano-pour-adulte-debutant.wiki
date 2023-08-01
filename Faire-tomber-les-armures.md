@@ -20,6 +20,27 @@ Pour les armures "b", nous remplaçons Si, Mi, La, Ré, Sol, Do, Fa par les touc
 
 Cette méthode ne remplace pas des cours de piano avec un professeur : son objectif est de lire rapidement et de déchiffrer une partition qui est complexe pour un parfait débutant. Elle m’a permis de jouer très rapidement un livre de chansons pour enfant ; elle permet aussi d’accompagner au chant en imposant une tonalité. Pour jouer avec un orchestre, la tonalité sera imposée comme d’ailleurs pour la lecture de musique pour un DJ avec une tonalité imposée pour enchaîner des morceaux musicaux agréablement pour l’oreille.
 
+
+# Jouez sans bémols
+
+Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est très ludique.
+
+![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
+
+Avec 1 bemol (b) noté en jaune et en rouge les touches avec un écart d'un demi-ton . 
+
+![bemol](https://github.com/arnaudrco/exemples/blob/main/gammeb.png)
+
+Avec 2 bemols (bb)
+
+![avec 3 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebb.png)
+
+Avec 3 bemols (bbb)
+
+![avec 2 bemols](https://github.com/arnaudrco/exemples/blob/main/gammebbb.png)
+
+C'est amusant : en vertical, nous pouvons faire coïncider la note ré (bbb), la (bb) et mi (b) avec la note si de la première ligne et jouer toutes les autres notes do ré mi fa sol la si do sans une seule touche noire. Nous pouvons aussi le faire avec les autres [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armures-bleues.pdf) et faire d'autres échelles pour retrouver la gamme do majeur.
+
 # Comment jouer facilement une partition sans dièse ?
 
 Nous allons maintenant faire ce qui est appelé une transposition en terme musical. Au lieu de placer les 2 pouces sur le Sol, nous allons placer les 2 pouces sur le Do, tout en continuant à déchiffrer la partition sans regarder le clavier. Cela revient à effectuer un décalage, la tonalité change, mais la mélodie est bien la même, et nous n’avons plus à nous soucier de l’armure
