@@ -76,7 +76,7 @@ pour la main droite : le doigt 5 est alors un Fa
 
 pour la main gauche : le doigt 5 est un Mi
 
-# Jouez avec les pavés rouges
+# Déplaçons les pavés rouges
 
 L’oreille est sensible à l’écart entre les notes. Nous avons représenté les notes sur une réglette. 
 
