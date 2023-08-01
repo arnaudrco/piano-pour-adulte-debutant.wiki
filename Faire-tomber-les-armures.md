@@ -88,7 +88,7 @@ En déplaçant nos réglettes, nous pouvons faire coïncider les notes blanches 
 
 ![reglette](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/reglette.png) 
 
-Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) ou suivre les [pavés rouges](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#jouez-avec-les-pav%C3%A9s-rouges) 
+Si vous aimez les chiffres vous pouvez [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) 
 
 ![paves](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/echelle-rouge.png)
 
