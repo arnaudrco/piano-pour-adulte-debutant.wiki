@@ -20,7 +20,7 @@ Pour les armures "b", nous remplaçons Si, Mi, La, Ré, Sol, Do, Fa par les touc
 
 # Jouez sans bémols
 
-Pas facile d'expliquer les bémols sans image. Chaque groupe de 7 notes soit un octave est représenté par un wagon
+Pas facile d'expliquer les bémols sans image. Chaque groupe de 7 notes ( Do Ré Mi jusqu'à Si ) soit un octave est représenté par un wagon. Les wagons sont accrochés les uns après les autres et je retrouve la même note Do sur tous les wagons.
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/1107ab87-af1a-4ad4-a138-26eaa7c0289b)
 
