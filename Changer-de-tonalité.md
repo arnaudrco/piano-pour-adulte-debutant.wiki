@@ -22,6 +22,11 @@ Je peux faire des exercices de transposition pour jouer une mélodie simple en d
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage.png)
 
+Pour comprendre le fonctionnement et [Faire-tomber-les-armures ](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures) prendre le petit train
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/839a4326-53c1-432a-89b4-c683e63a3b14)
+
+
 Changer de tonalité pour jouer plus grave 
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage1.png)
