@@ -42,24 +42,6 @@ D'autres méthodes existent : je peux repérer des groupes de 2 ou 3 notes pour 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/69eac974-203a-47e3-9672-d596ffaf52d9)
 
-# Repérer les DO
-
-Il y a beaucoup de notes ? Pas pour un très jeune enfant qui adore sortir le clavier et jouer le "gros ours" en tapant le plus de touches ! Mais il repère très vite les octaves et les notes qui sonnent bien ensemble avec les tierces [des vagues ](http://quivapiano.adhelis.com/03romantique/ivanovich_vagues_d.pdf) : La seconde (pour deux noms de notes qui se suivent), la tierce, la carte, la quinte, la sixte, la septième, l’octave…
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5a213a23-6cf1-428d-ad17-765967555294)
-
-## clavier 49
-
-Le clavier "maitre 49 touches" fait en réalité 50 touches avec 7x7 notes plus 1 de DO à DO : 7 gammes complètes !
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e5705b50-4d1c-4538-9b95-23c9aeb2d0d0)
-
-## grand clavier
-
-Le clavier "88 touches" fait exactement 88 touches avec 12x7 notes plus 3 : il commence en fait par le "A" en [notation-ABCD](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/notation-ABCD)  : on récite l'alphabet et cette fois le DO est au centre
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e6f913ac-984f-4537-8c24-2f7ccc30c4a0)
-
 # Partition 
 
 Comment trouver la partition la plus simple ? Vous pouvez [faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures) Regarder les correspondances des notes dans la [table](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/tables) pour commencer par la note la plus facile suivant votre partition. Amusez vous avec les [accords](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords) et jouez sans partitions ! Tout a commencé en voulant jouer un livre de chansons sur un piano pour enfant
