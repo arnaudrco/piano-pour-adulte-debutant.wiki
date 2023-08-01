@@ -31,12 +31,17 @@ J'utilise un clavier spécial pour [Changer-de-tonalité](https://github.com/arn
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/7a143ae6-5d77-4be0-9c26-e4762bc6d4f7)
 
-
-
-
 Les transpositions de gamme sont difficiles. Nous pouvons par contre les représenter visuellement en prenant une échelle régulière avec les 12 notes ( 7 touches blanches et 5 touches noires ). En rouge, nous avons les 2 touches avec seulement un écart d'un demi-ton pour la gamme des claviers de piano. La gamme do majeur est très ludique.
 
 ![gamme](https://github.com/arnaudrco/exemples/blob/main/gamme.png)
+
+## petit train de la gamme majeure
+
+cela va devenir compliqué : nous avons une séquence régulière ; je vais utiliser un train pour représenter la gamme des notes 
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35c14ae9-46ec-4220-b4ee-6d0c3df0530c)
+
+## 1 bemol
 
 Avec 1 bemol (b) noté en jaune et en rouge les touches avec un écart d'un demi-ton . 
 
