@@ -4,7 +4,7 @@ C'est difficile ! Les écoles de musique sont de bon conseil et proposent d'util
 
 # Repérer les DO
 
-Il y a beaucoup de notes ? Pas pour un très jeune enfant qui adore sortir le clavier et jouer le "gros ours" en tapant le plus de touches ! Mais il repère très vite les octaves et les notes qui sonnent bien ensemble avec les tierces [des vagues ](http://quivapiano.adhelis.com/03romantique/ivanovich_vagues_d.pdf) : La seconde (pour deux noms de notes qui se suivent), la tierce, la carte, la quinte, la sixte, la septième, l’octave…
+Il y a beaucoup de notes ? Pas pour un très jeune enfant qui adore sortir le clavier et jouer le "gros ours" en tapant le plus de touches possibles ! Mais il repère très vite les octaves et les notes qui sonnent bien ensemble avec les tierces [des vagues ](http://quivapiano.adhelis.com/03romantique/ivanovich_vagues_d.pdf) : La seconde (pour deux noms de notes qui se suivent), la tierce, la carte, la quinte, la sixte, la septième, l’octave…
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/5a213a23-6cf1-428d-ad17-765967555294)
 
