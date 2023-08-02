@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/1cfdcb00-f53f-404d-b2ad-1a5b8e9271f4)
+
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes en changeant de [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
 ![armure](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/6e26c76a-117e-4895-9b07-78f94925054d)
