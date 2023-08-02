@@ -1,8 +1,7 @@
 Partition sans armure et chanson sans partition !
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
-
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/aa1b9961-b6dd-4df3-ba2e-a20303a2f7ac)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/60d92566-e1a8-4719-b7f9-10e3cd547311)
 
 Vous avez envie de faire du piano mais vous en avez jamais joué ? Un piano dort dans votre cave ? Apprendre toutes les notes fait peur ? Avec des illustrations, j'ai réussi à [Changer-de-tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9) et [Faire-tomber-les-armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures), [Jouer-en-comptant-ses-doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts) J'ai tenté l'expérience avec un petit clavier sur ordinateur et un piano de concert ! 
 
