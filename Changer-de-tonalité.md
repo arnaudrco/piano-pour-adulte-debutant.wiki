@@ -28,7 +28,7 @@ Pour comprendre le fonctionnement et [Faire-tomber-les-armures ](https://github.
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/839a4326-53c1-432a-89b4-c683e63a3b14)
 
-Changer de tonalité pour jouer plus aiguë. Ce n'est pas si facile : pour jouer la même mélodie "do ré mi fa sol la si do" je chante "gratte moi la puce que j'ai dans le dos" en essayant de trouver les bonnes touches
+Changer de tonalité pour jouer plus aiguë. Ce n'est pas si facile : pour jouer la même mélodie "do ré mi fa sol la si do" je chante "gratte moi la puce que j'ai dans le dos" en essayant de trouver les bonnes touches. Le "fa" sonne faux et je choisis le fa# pour le remplacer. Ouf c'est plus joli !
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage2.png)
 
