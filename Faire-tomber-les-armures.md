@@ -2,6 +2,8 @@
 
 Une difficulté au piano est de jouer avec des « armures » : nous présentons une méthode simple qui évite d’avoir à jouer les touches noires des dièses et des bémol pour les partitions les plus courantes en changeant de [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9)
 
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/fd84ca6f-b577-45e6-8a62-5376d42ba418)
+
 avec cette armure, nous jouons Fa dièse à la place du Fa, la touche noire juste à sa droite :
 
 ![armured](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/armured.png) 
