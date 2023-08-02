@@ -34,7 +34,7 @@ Changer de tonalité pour jouer plus aiguë. Ce n'est pas si facile : pour jouer
 
 Nous avons décalé d'un ton : amusez vous à faire d'autres décalages pour faire tomber les [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures) !
 
-Changer de tonalité pour jouer plus grave, j'ai aussi des difficultés sans prendre des touches noires. 
+Changer de tonalité pour jouer plus grave, j'ai aussi des difficultés sans prendre des touches noires. Pour décaler d'un ton, je suis obligé de prendre un la# mais après c'est plus facile.
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage1.png)
 
