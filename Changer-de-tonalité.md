@@ -2,6 +2,8 @@
 
 # Étirons le clavier
 
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/be5ff499-30ee-4eb7-95ba-8754d53bdb27)
+
 Sur notre clavier, les touches noires sont toutes petites : ce n'est pas juste !
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/fc63771f-ea16-43dd-9211-3e0286abe03e)
