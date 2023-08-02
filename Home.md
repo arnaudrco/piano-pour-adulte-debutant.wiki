@@ -1,6 +1,6 @@
-Partition sans armure et chanson sans partition !
-
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+Partition sans armure et chanson sans partition ! Vous avez du mal à changer les mentalités ? changez de tonalité avec une méthode iconoclaste pour découper les armures ou taper avec un marteau pour créer un clavier de piano aplati !
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/94111faf-df91-4a4d-ab47-00ed2d957e85)
 
