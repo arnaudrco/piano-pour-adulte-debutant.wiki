@@ -28,13 +28,13 @@ Pour comprendre le fonctionnement et [Faire-tomber-les-armures ](https://github.
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/839a4326-53c1-432a-89b4-c683e63a3b14)
 
-Changer de tonalité pour jouer plus aiguë. Ce n'est pas si facile : pour jouer la même mélodie "do ré mi fa sol la si do" je chante "gratte moi la puce que j'ai dans le dos" en essayant de trouver les bonnes touches. Le "fa" sonne faux et je choisis le fa# pour le remplacer. Ouf c'est plus joli !
+Changer de tonalité pour jouer plus aiguë. Ce n'est pas si facile, même pour un pianiste avec un bon niveau : pour jouer la même mélodie "do ré mi fa sol la si do" je chante "gratte moi la puce que j'ai dans le dos" en essayant de trouver les bonnes touches. Le "fa" sonne faux et je choisis le fa# pour le remplacer. Ouf c'est plus joli !
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage2.png)
 
 Nous avons décalé d'un ton : amusez vous à faire d'autres décalages pour faire tomber les [armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures) !
 
-Changer de tonalité pour jouer plus grave, j'ai aussi des difficultés sans prendre des touches noires. Pour décaler d'un ton, je suis obligé de prendre un la# mais après beaucoup d'exercice c'est plus facile.
+Changer de tonalité pour jouer plus grave, j'ai aussi des difficultés sans prendre des touches noires. Pour décaler d'un ton, je suis obligé de prendre un la# mais après beaucoup d’entraînement c'est plus facile.
 
 ![exemples](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/decalage1.png)
 
