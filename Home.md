@@ -108,9 +108,11 @@ Pour les partitions rechercher "chords" pour avoir des fichiers d'accords et le 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/e7c78fcb-6fd6-4826-8b58-cc5966312969)
 
-Le beau Danube bleu disponible en format MIDI [ici](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-beau-danube-bleu.mid) utilise un accord Do majeur Do Mi Sol : Do Do Mi Sol Sol 
+Le beau Danube bleu disponible en format MIDI [ici](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/le-beau-danube-bleu.mid) utilise un [accord](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/les-accords) en Do majeur Do Mi Sol  
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/2ef42b6f-1e75-4c15-a2e2-c13410e22e4a)
+
+Do Do Mi Sol Sol : laissez vous guider par les flons flons !
 
 Pages connexes :
 
