@@ -53,14 +53,7 @@ Comment trouver la partition la plus simple ? Vous pouvez [faire tomber les armu
 je veux jouer la partition pour un air connu : [j'ai du bon tabac](https://user-images.githubusercontent.com/90700891/156921185-2193280a-92d6-4ddd-8b95-06bb7f6afd8e.mp4) , mais il faut jouer avec les touches blanches et les touches noires de mon piano si je commence par un ré, les premières note de cette partition sont ré, mi, fa dièse ( touche noire à droite du fa )
 
 
-si je commence à jouer avec une autre note comme le sol, en déplaçant mes mains, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano avec sol, fa et mi.
-
-
-https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/db11ee6f-1f71-4221-8dd3-c569cdea7b16
-
-
-
-[j'ai du bon tabac en commençant par un sol](https://user-images.githubusercontent.com/90700891/156923137-aec508ee-ac7b-4d07-b44f-4304ad9ac7ae.mp4)
+si je commence à jouer avec une autre note comme le sol [j'ai du bon tabac en commençant par un sol](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/db11ee6f-1f71-4221-8dd3-c569cdea7b16) , en déplaçant mes mains, j'ai le même air de musique, et miracle je n'ai plus que des touches blanches du piano avec sol, fa et mi.
 
 la note de départ d'une partition peut être choisie comme vous voulez ; cela change simplement la [tonalité](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Changer-de-tonalit%C3%A9) ; vous pouvez en choisir une qui vous évitera le plus souvent de jouer les touches noires du clavier : les dièses ou les bémols
 
