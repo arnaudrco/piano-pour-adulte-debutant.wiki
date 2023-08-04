@@ -10,7 +10,7 @@ Vous avez envie de faire du piano mais vous en avez jamais joué ? Un piano dort
 
 # Un cadre pour le clavier
 
-Pour débuter certains propose des gommettes à coller avec le nom des touches. Comment encadrer toutes ces notes ? Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
+Pour débuter certains proposent des gommettes à coller avec le nom des touches. Comment encadrer toutes ces notes ? Comment retrouver toutes les notes ? La position de la "grille" (portée main droite et portée main gauche) du solfège sur un clavier m'a été très difficile pour commencer : 88 touches sur un clavier classique
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/35f23c81-8c4a-4149-a226-4ef5a518f8b8)
 
