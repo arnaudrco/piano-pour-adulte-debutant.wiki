@@ -63,7 +63,9 @@ voici une partition plus simple pour commencer en commençant par un do
 
 # Et si je veux changer ?
 
-c'est possible : je peux commencer par un fa en jouant le si bémol
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/16a2251a-be86-48cc-b101-d55fc9899541)
+
+Non non, rien à changé chantait les poppys pendant les années Barclay mais c'est possible : je peux commencer par un fa en jouant le si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
 
