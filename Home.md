@@ -114,8 +114,14 @@ Le beau Danube bleu disponible en format MIDI [ici](https://github.com/arnaudrco
 
 Do Do Mi Sol Sol : laissez vous guider par les flons flons !
 
+Faites des mathématiques en [musique](https://github.com/anumby-source/jouets/wiki/Math#musique) pour jouer le Boléro 
+
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ce7601a5-9239-4d1d-b2c9-3ddf3a54f04e)
+
+
 Pages connexes :
 
+1. [Math](https://github.com/anumby-source/jouets/wiki/Math#musique)
 1. [Trouver la bonne partition](#Partition)
 1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
 1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
