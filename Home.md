@@ -120,8 +120,7 @@ Faites des mathématiques en [musique](https://github.com/anumby-source/jouets/w
 
 
 Pages connexes :
-
-1. [Math](https://github.com/anumby-source/jouets/wiki/Math#musique)
+1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
 1. [Trouver la bonne partition](#Partition)
 1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
 1. [Faire tomber les armures](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Faire-tomber-les-armures#Armures)
