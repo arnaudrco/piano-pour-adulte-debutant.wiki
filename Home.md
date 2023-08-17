@@ -4,11 +4,9 @@
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/c31c5a9a-2d87-4b98-ad3a-bf7a5317600c)
 
-C'est difficile d'apprendre le piano et de commencer du solfège pour un adulte et même des jeunes enfants. Si j’avais un marteau je frapperai sur un clavier pour le rendre plus simple. Au fait oui, les pianos mécaniques ont bien des marteaux !
-
+C'est difficile d'apprendre le piano et de commencer du solfège pour un adulte et même des jeunes enfants. Si j’avais un marteau je frapperai sur un clavier pour le rendre plus simple. Au fait oui, les pianos mécaniques ont bien des marteaux ! [source](http://kyolaccordeur06.canalblog.com/archives/2013/06/19/27463738.html)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/0d665fe4-052d-4bb1-83f9-4cf23b02ccad)
-
 
 Partition sans armure et chanson sans partition ! Vous avez du mal à changer les mentalités ? changez de tonalité avec une méthode iconoclaste pour découper les armures ou taper avec un marteau pour créer un clavier de piano aplati !
 
