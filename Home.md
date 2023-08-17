@@ -75,7 +75,7 @@ voici une partition plus simple pour commencer en commençant par un do
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/16a2251a-be86-48cc-b101-d55fc9899541)
 
-Non non, rien à changé chantait les poppys pendant les années Barclay, la mélodie reste la même et c'est possible : je peux commencer par un fa en jouant le si bémol
+Non non, rien à changé chantait le groupe des poppys pendant les années Barclay, la mélodie reste la même et c'est possible : je peux commencer par un fa en jouant le si bémol
 
 ![première note fa](https://github.com/arnaudrco/piano-pour-adulte-debutant/blob/main/j'ai%20du%20bon%20tabac.png)
 
