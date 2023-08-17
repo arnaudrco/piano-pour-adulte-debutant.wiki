@@ -30,7 +30,7 @@ J'ai commencé par mettre 2 gommettes rouges ( 2 petits rectangles pour les 2 no
 
 En prenant comme repère mes deux auriculaires, les deux rectangles rouges représentent G sur la portée de la main gauche et F sur la main droite. 
 
-![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/32748ffc-ecca-4ebc-a0f2-d684052aa060)
+![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/44f52397-281e-4b47-aeee-63ba0441a502)
 
 Les notes du milieu entre mes deux pouces forment un "ace"
 
