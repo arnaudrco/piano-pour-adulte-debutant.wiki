@@ -8,7 +8,9 @@ C'est difficile d'apprendre le piano et de commencer du solfège pour un adulte 
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/0d665fe4-052d-4bb1-83f9-4cf23b02ccad)
 
-Partition sans armure et chanson sans partition ! Vous avez du mal à changer les mentalités ? changez de tonalité avec une méthode iconoclaste pour découper les armures ou taper avec un marteau pour créer un clavier de piano aplati !
+# Partition sans armure et chanson sans partition 
+
+Vous avez du mal à changer les mentalités ? changez de tonalité avec une méthode iconoclaste pour découper les armures ou taper avec un marteau pour créer un clavier de piano aplati !
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/94111faf-df91-4a4d-ab47-00ed2d957e85)
 
