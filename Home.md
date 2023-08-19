@@ -130,8 +130,6 @@ Faites des mathématiques en [musique](https://github.com/anumby-source/jouets/w
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ce7601a5-9239-4d1d-b2c9-3ddf3a54f04e)
 
-
-Pages connexes :
 1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
 1. [Trouver la bonne partition](#Partition)
 1. [Jouer en comptant ses doigts](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Jouer-en-comptant-ses-doigts)
