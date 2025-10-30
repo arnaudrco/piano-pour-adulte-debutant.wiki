@@ -5,3 +5,19 @@
 https://www.eleccircuit.com/create-music-with-ic-um66t/
 
 <img width="383" height="173" alt="image" src="https://github.com/user-attachments/assets/72dcbb01-7dac-4826-bc16-aa88bcbca7ef" />
+
+
+* UM66T-01 L/S	Jingle Bells + Santa Claus Is Coming to Town + We Wish You a Merry X’mas
+* UM66T-02 L/S	Jingle Bells
+* UM66T-04 L/S	Jingle Bells + Rudolph, the Red-Nosed Reindeer + Joy to the World
+* UM66T-05 L/S	Home Sweet Home
+* UM66T-06 L/S	Let Me Call You Sweetheart
+* UM66T-08 L/S	Happy Birthday to You
+* UM66T-09 L/S	Wedding March (Mendelssohn)
+* UM66T-11 L/S	Love Me Tender, Love Me True
+* UM66T-13 L/S	Easter Parade
+* [UM66T-19 L/S](https://amzn.to/4fpKyIU) 	For Alice (Für Elise)
+* UM66T-32 L/S	Waltz
+* UM66T-33 L/S	Mary Had a Little Lamb
+* UM66T-34 L/S	The Train Is Running Fast
+* UM66T-68 L/S	It’s a Small World
