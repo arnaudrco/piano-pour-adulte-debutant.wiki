@@ -2,14 +2,7 @@
 
 Il manquait une rubrique sur la musique ; j'ai commencé à regrouper des réalisations ; un jouet en panne qui ne joue plus ? un petit composant unique lui donne un air de fête
 
-# [Boite à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
-# logiciels de [musique](https://github.com/anumby-source/jouets/wiki/Musique)
-# [sonnette](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable) programmable
-
-
-
-
-# mélodie unique
+# mélodie unique sur un composant
 
 [mélodie](https://www.eleccircuit.com/create-music-with-ic-um66t/)
 
@@ -32,3 +25,9 @@ Fwd: GUIDE
 * UM66T-33 L/S	Mary Had a Little Lamb
 * UM66T-34 L/S	The Train Is Running Fast
 * UM66T-68 L/S	It’s a Small World
+
+
+# [Boite à musique](https://github.com/arnaudrco/exemples/wiki/Bo%C3%AEtes-%C3%A0-musique)
+# logiciels de [musique](https://github.com/anumby-source/jouets/wiki/Musique)
+# [sonnette](https://github.com/anumby-source/jouets/wiki/Sonnette-programmable) programmable
+
