@@ -15,6 +15,9 @@ Mode d'exécution qui consiste à décaler légèrement le rythme de la mélodie
 * jouer régulirement 30 mn
 * jouer avec un tablier
 * note de passage
+
+une note de passage est une broderie dont la note résolutive est différente de sa note préparatoire
+
 * jouer avec le chromatisme
 *  mobile sheat
 
