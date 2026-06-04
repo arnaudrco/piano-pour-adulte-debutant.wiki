@@ -16,7 +16,7 @@ J'ai tendance à accélérer ou ralentir ; le "rubato" consiste à décaler lég
 * jouer avec un tablier
 * note de passage
 
-Un tablier cache le clavier : il faut mémoriser l'emplacement de chaque doigt ! une note de passage est une "broderie dont la note résolutive est différente de sa note préparatoire" sur wikipédia : c'est tellement agréable lorsqu'un pianiste vous montre le résultat
+Pas facile de jouer sans regarder le clavier ! Un tablier cache le clavier : il faut mémoriser l'emplacement de chaque doigt ! une note de passage est une "broderie dont la note résolutive est différente de sa note préparatoire" sur wikipédia : c'est tellement agréable lorsqu'un pianiste vous montre le résultat
 
 * jouer avec le chromatisme
 *  mobile sheet
