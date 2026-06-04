@@ -4,22 +4,25 @@
 
 # Apprendre à tout age
 
-merci à Philippe des Clefs d'Orsay pour sa leçon magistrale !
+J'ai beaucoup appris en peu de temps ; merci à Philippe des Clefs d'Orsay pour sa leçon magistrale !
 
 <img width="843" height="350" alt="image" src="https://github.com/user-attachments/assets/b416b27d-4b42-473c-a30b-c39a312a2df6" />
 
 * éviter le rubato
 
-Mode d'exécution qui consiste à décaler légèrement le rythme de la mélodie en retardant certaines notes, en en précipitant d'autres, tandis que l'accompagnement demeure strictement mesuré
+J'ai tendance à accélérer ou ralentir ; le "rubato" consiste à décaler légèrement le rythme de la mélodie en retardant certaines notes, en en précipitant d'autres, tandis que l'accompagnement demeure strictement mesuré (wikipédia) ; mieux vaut jouer régulièrement !
 
-* jouer régulirement 30 mn
+* jouer régulierement 30 mn
 * jouer avec un tablier
 * note de passage
 
-une note de passage est une broderie dont la note résolutive est différente de sa note préparatoire
+Un tablier cache le clavier : il faut mémoriser l'emplacement de chaque doigt ! une note de passage est une "broderie dont la note résolutive est différente de sa note préparatoire" sur wikipédia : c'est tellement agréable lorsqu'un pianiste vous montre le résultat
 
 * jouer avec le chromatisme
-*  mobile sheat
+*  mobile sheet
+
+<img width="325" height="418" alt="image" src="https://github.com/user-attachments/assets/b0d555a4-1e9b-4944-b41c-0fc84e89aec1" />
+
 
 https://www.clefsdorsay.fr/
 
