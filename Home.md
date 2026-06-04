@@ -2,6 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Prendre des cours
+
+* éviter le rubato
+* jouer régulirement 30 mn
+* jouer avec un tablier
+* note de passage
+* jouer avec le chromatisme
+* outil mobile sheat
+
 # Si j’avais un marteau
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/c31c5a9a-2d87-4b98-ad3a-bf7a5317600c)
