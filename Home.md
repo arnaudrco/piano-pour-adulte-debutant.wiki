@@ -2,14 +2,23 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# Prendre des cours
+# Apprendre à tout age
+
+merci à Philippe des Clefs d'Orsay pour sa leçon magistrale !
+
+<img width="843" height="350" alt="image" src="https://github.com/user-attachments/assets/b416b27d-4b42-473c-a30b-c39a312a2df6" />
 
 * éviter le rubato
+
+Mode d'exécution qui consiste à décaler légèrement le rythme de la mélodie en retardant certaines notes, en en précipitant d'autres, tandis que l'accompagnement demeure strictement mesuré
+
 * jouer régulirement 30 mn
 * jouer avec un tablier
 * note de passage
 * jouer avec le chromatisme
-* outil mobile sheat
+*  mobile sheat
+
+https://www.clefsdorsay.fr/
 
 # Si j’avais un marteau
 
