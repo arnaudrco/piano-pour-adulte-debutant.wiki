@@ -4,7 +4,7 @@
 
 # jouer sans regarder le clavier
 
-Jouer sans décoller les yeux de ma partition : comment faire ? Les touches noires sont bien utiles pour positionner les doigts 
+Jouer avec un tablier pour cacher le clavier ? Jouer sans décoller les yeux de ma partition : comment faire ? Les touches noires sont bien utiles pour positionner les doigts 
 
 <img width="531" height="532" alt="image" src="https://github.com/user-attachments/assets/4054d6f0-d231-42b9-bde8-bb78d98a95e7" />
 
