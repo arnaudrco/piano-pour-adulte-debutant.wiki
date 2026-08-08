@@ -2,6 +2,15 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# jouer sans regarder le clavier
+
+Jouer sans décoller les yeux de ma partition : comment faire ? Les touches noires sont bien utiles pour positionner les doigts 
+
+<img width="531" height="532" alt="image" src="https://github.com/user-attachments/assets/4054d6f0-d231-42b9-bde8-bb78d98a95e7" />
+
+https://astuces-piano-virtuose.com/jouer-du-piano-par-coeur-ou-jouer-avec-partition/
+
+
 # Apprendre à tout age
 
 J'ai beaucoup appris en peu de temps ; merci à Philippe des Clefs d'Orsay pour sa leçon magistrale !
