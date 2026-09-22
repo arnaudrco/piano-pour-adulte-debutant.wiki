@@ -4,7 +4,12 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # musicothérapie
 
-La musique soigne 
+Je ne pensais pas que c'était aussi efficace. La musique soigne. 
+
+* Réduction du stress : Elle aide à diminuer l'anxiété, l'agitation et la dépression chez les personnes malades.
+* Stimulation de la mémoire : La mémoire musicale résiste souvent à la maladie, ce qui permet de réactiver des souvenirs anciens à travers des chansons familières.
+* Amélioration de la communication : Elle favorise l'expression des émotions et recrée du lien social, notamment lors d'ateliers collectifs ou de chant.
+
 
 <img width="547" height="365" alt="image" src="https://github.com/user-attachments/assets/8054a65d-b922-43fa-94b4-1292be9ff0d0" />
 
