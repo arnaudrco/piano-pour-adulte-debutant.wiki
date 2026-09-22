@@ -2,6 +2,14 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# musicothérapie
+
+La musique soigne 
+
+<img width="547" height="365" alt="image" src="https://github.com/user-attachments/assets/8054a65d-b922-43fa-94b4-1292be9ff0d0" />
+
+https://spot.csemichelin.fr/articles/la-musicotherapie-quand-la-musique-adoucit-nos-maux/
+
 # jouer sans regarder le clavier
 
 Jouer avec un tablier pour cacher le clavier ? Jouer sans décoller les yeux de ma partition : comment faire ? Les touches noires sont bien utiles pour positionner les doigts
