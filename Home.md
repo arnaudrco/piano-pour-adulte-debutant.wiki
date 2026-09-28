@@ -2,13 +2,6 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# Instruments de musique
-
-Construire son propre clavier ? jouer avec un [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin) ? J'adore 
-
-<img width="555" height="198" alt="image" src="https://github.com/user-attachments/assets/90b49c2b-2fa8-4c00-8b8f-08f2965f75b6" />
-
-Source https://github.com/Alxdreee/TYPE-2
 
 # musicothérapie
 
@@ -187,6 +180,17 @@ Do Do Mi Sol Sol : laissez vous guider par les flons flons !
 Faites des mathématiques en [musique](https://github.com/anumby-source/jouets/wiki/Math#musique) pour jouer le Boléro avec [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ce7601a5-9239-4d1d-b2c9-3ddf3a54f04e)
+
+
+# Instruments de musique
+
+Construire son propre clavier ? jouer avec un [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin) ? J'adore 
+
+<img width="555" height="198" alt="image" src="https://github.com/user-attachments/assets/90b49c2b-2fa8-4c00-8b8f-08f2965f75b6" />
+
+Source https://github.com/Alxdreee/TYPE-2
+
+# Liens
 
 1. [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin)
 1. [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
