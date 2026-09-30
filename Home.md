@@ -182,16 +182,9 @@ Faites des mathématiques en [musique](https://github.com/anumby-source/jouets/w
 ![image](https://github.com/arnaudrco/piano-pour-adulte-debutant/assets/90700891/ce7601a5-9239-4d1d-b2c9-3ddf3a54f04e)
 
 
-# Instruments de musique
-
-Construire son propre clavier ? jouer avec un [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin) ? J'adore 
-
-<img width="555" height="198" alt="image" src="https://github.com/user-attachments/assets/90b49c2b-2fa8-4c00-8b8f-08f2965f75b6" />
-
-Source https://github.com/Alxdreee/TYPE-2
-
 # Liens
 
+1. [instruments](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki/Instruments-de-musique)
 1. [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin)
 1. [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 1. [les-intervalles-au-piano](https://github.com/anumby-source/jouets/wiki/Math#les-intervalles-au-piano)
