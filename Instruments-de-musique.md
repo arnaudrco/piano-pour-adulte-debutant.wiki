@@ -1,6 +1,16 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+
 Il manquait une rubrique sur la musique ; j'ai commencé à regrouper des réalisations ; un jouet en panne qui ne joue plus ? un petit composant unique lui donne un air de fête
+
+# Synthétiseur
+
+Construire son propre clavier ? jouer avec un [Theremin](https://github.com/anumby-source/jouets/wiki/Theremin) ? J'adore 
+
+<img width="555" height="198" alt="image" src="https://github.com/user-attachments/assets/90b49c2b-2fa8-4c00-8b8f-08f2965f75b6" />
+
+Source https://github.com/Alxdreee/TYPE-2
+
 
 # mélodie unique sur un composant
 
